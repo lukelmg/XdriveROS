@@ -1,0 +1,12 @@
+Metadata-Version: 2.1
+Name: xdrive-control
+Version: 0.1.0
+Summary: ROS 2 node to control an X-drive base using a PCA9685 over I2C.
+Home-page: UNKNOWN
+Maintainer: user
+Maintainer-email: user@example.com
+License: MIT
+Platform: UNKNOWN
+
+UNKNOWN
+

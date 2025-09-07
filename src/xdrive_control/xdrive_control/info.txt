@@ -1,0 +1,5 @@
+Build package and source:
+colcon build --packages-select xdrive_control && source install/setup.bash
+
+Start xdrive:
+ros2 run xdrive_control xdrive_node --ros-args -p use_joy:=true

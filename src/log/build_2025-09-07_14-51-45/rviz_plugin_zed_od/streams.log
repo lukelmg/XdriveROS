@@ -1,0 +1,2 @@
+[0.140s] Invoking command in '/home/ironton/ros2_ws/src/build/rviz_plugin_zed_od': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble:/home/ironton/ros2_ws/install/xdrive_control /usr/bin/cmake --build /home/ironton/ros2_ws/src/build/rviz_plugin_zed_od -- -j6 -l6
+[0.290s] gmake: *** [Makefile:349: cmake_check_build_system] Interrupt

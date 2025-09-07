@@ -1,0 +1,35 @@
+[0.043s] Invoking command in '/home/ironton/ros2_ws/src/build/zed_tutorial_pos_tracking': /usr/bin/cmake /home/ironton/ros2_ws/src/zed-ros2-examples/tutorials/zed_pose_tutorial -DCMAKE_INSTALL_PREFIX=/home/ironton/ros2_ws/src/install/zed_tutorial_pos_tracking
+[0.695s] -- The C compiler identification is GNU 11.4.0
+[1.120s] -- The CXX compiler identification is GNU 11.4.0
+[1.146s] -- Detecting C compiler ABI info
+[1.325s] -- Detecting C compiler ABI info - done
+[1.352s] -- Check for working C compiler: /usr/bin/cc - skipped
+[1.353s] -- Detecting C compile features
+[1.354s] -- Detecting C compile features - done
+[1.364s] -- Detecting CXX compiler ABI info
+[1.519s] -- Detecting CXX compiler ABI info - done
+[1.531s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[1.532s] -- Detecting CXX compile features
+[1.533s] -- Detecting CXX compile features - done
+[1.536s] [0m* ROS2 distro variable not set. Trying to figure it out...[0m
+[1.551s] [0m*** WARNING *** ROS2 distro is unknown. This package could not work correctly.[0m
+[1.576s] [31mCMake Error at CMakeLists.txt:63 (find_package):
+[1.577s]   By not providing "Findament_cmake_auto.cmake" in CMAKE_MODULE_PATH this
+[1.577s]   project has asked CMake to find a package configuration file provided by
+[1.577s]   "ament_cmake_auto", but CMake did not find one.
+[1.577s] 
+[1.577s]   Could not find a package configuration file provided by "ament_cmake_auto"
+[1.577s]   with any of the following names:
+[1.577s] 
+[1.577s]     ament_cmake_autoConfig.cmake
+[1.578s]     ament_cmake_auto-config.cmake
+[1.578s] 
+[1.578s]   Add the installation prefix of "ament_cmake_auto" to CMAKE_PREFIX_PATH or
+[1.578s]   set "ament_cmake_auto_DIR" to a directory containing one of the above
+[1.578s]   files.  If "ament_cmake_auto" provides a separate development package or
+[1.578s]   SDK, be sure it has been installed.
+[1.578s] 
+[1.578s] [0m
+[1.578s] -- Configuring incomplete, errors occurred!
+[1.578s] See also "/home/ironton/ros2_ws/src/build/zed_tutorial_pos_tracking/CMakeFiles/CMakeOutput.log".
+[1.597s] Invoked command in '/home/ironton/ros2_ws/src/build/zed_tutorial_pos_tracking' returned '1': /usr/bin/cmake /home/ironton/ros2_ws/src/zed-ros2-examples/tutorials/zed_pose_tutorial -DCMAKE_INSTALL_PREFIX=/home/ironton/ros2_ws/src/install/zed_tutorial_pos_tracking

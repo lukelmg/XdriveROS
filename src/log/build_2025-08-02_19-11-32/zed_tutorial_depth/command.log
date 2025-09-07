@@ -1,0 +1,2 @@
+Invoking command in '/home/ironton/ros2_ws/src/build/zed_tutorial_depth': /usr/bin/cmake /home/ironton/ros2_ws/src/zed-ros2-examples/tutorials/zed_depth_tutorial -DCMAKE_INSTALL_PREFIX=/home/ironton/ros2_ws/src/install/zed_tutorial_depth
+Invoked command in '/home/ironton/ros2_ws/src/build/zed_tutorial_depth' returned '1': /usr/bin/cmake /home/ironton/ros2_ws/src/zed-ros2-examples/tutorials/zed_depth_tutorial -DCMAKE_INSTALL_PREFIX=/home/ironton/ros2_ws/src/install/zed_tutorial_depth

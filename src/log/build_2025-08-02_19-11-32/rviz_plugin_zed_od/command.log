@@ -1,0 +1,2 @@
+Invoking command in '/home/ironton/ros2_ws/src/build/rviz_plugin_zed_od': /usr/bin/cmake /home/ironton/ros2_ws/src/zed-ros2-examples/rviz-plugin-zed-od -DCMAKE_INSTALL_PREFIX=/home/ironton/ros2_ws/src/install/rviz_plugin_zed_od
+Invoked command in '/home/ironton/ros2_ws/src/build/rviz_plugin_zed_od' returned '1': /usr/bin/cmake /home/ironton/ros2_ws/src/zed-ros2-examples/rviz-plugin-zed-od -DCMAKE_INSTALL_PREFIX=/home/ironton/ros2_ws/src/install/rviz_plugin_zed_od

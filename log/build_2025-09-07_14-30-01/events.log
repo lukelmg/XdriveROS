@@ -1,0 +1,75 @@
+[0.000000] (-) TimerEvent: {}
+[0.000417] (-) JobUnselected: {'identifier': 'rviz_plugin_zed_od'}
+[0.000701] (-) JobUnselected: {'identifier': 'zed_aruco_localization'}
+[0.001153] (-) JobUnselected: {'identifier': 'zed_components'}
+[0.001417] (-) JobUnselected: {'identifier': 'zed_depth_to_laserscan'}
+[0.001457] (-) JobUnselected: {'identifier': 'zed_display_rviz2'}
+[0.001661] (-) JobUnselected: {'identifier': 'zed_ipc'}
+[0.001738] (-) JobUnselected: {'identifier': 'zed_multi_camera'}
+[0.001919] (-) JobUnselected: {'identifier': 'zed_rgb_convert'}
+[0.001978] (-) JobUnselected: {'identifier': 'zed_robot_integration'}
+[0.002021] (-) JobUnselected: {'identifier': 'zed_ros2'}
+[0.002073] (-) JobUnselected: {'identifier': 'zed_topic_benchmark'}
+[0.002107] (-) JobUnselected: {'identifier': 'zed_topic_benchmark_component'}
+[0.002135] (-) JobUnselected: {'identifier': 'zed_topic_benchmark_interfaces'}
+[0.002163] (-) JobUnselected: {'identifier': 'zed_tutorial_depth'}
+[0.002190] (-) JobUnselected: {'identifier': 'zed_tutorial_pos_tracking'}
+[0.002217] (-) JobUnselected: {'identifier': 'zed_tutorial_video'}
+[0.002244] (-) JobUnselected: {'identifier': 'zed_wrapper'}
+[0.002278] (xdrive_control) JobQueued: {'identifier': 'xdrive_control', 'dependencies': OrderedDict()}
+[0.002315] (xdrive_control) JobStarted: {'identifier': 'xdrive_control'}
+[0.099470] (-) TimerEvent: {}
+[0.200197] (-) TimerEvent: {}
+[0.300760] (-) TimerEvent: {}
+[0.401250] (-) TimerEvent: {}
+[0.501684] (-) TimerEvent: {}
+[0.602317] (-) TimerEvent: {}
+[0.703059] (-) TimerEvent: {}
+[0.803587] (-) TimerEvent: {}
+[0.904121] (-) TimerEvent: {}
+[1.004656] (-) TimerEvent: {}
+[1.105272] (-) TimerEvent: {}
+[1.206414] (-) TimerEvent: {}
+[1.308065] (-) TimerEvent: {}
+[1.408856] (-) TimerEvent: {}
+[1.509765] (-) TimerEvent: {}
+[1.611289] (-) TimerEvent: {}
+[1.679447] (xdrive_control) Command: {'cmd': ['/usr/bin/python3', '-W', 'ignore:setup.py install is deprecated', '-W', 'ignore:easy_install command is deprecated', 'setup.py', 'develop', '--editable', '--build-directory', '/home/ironton/ros2_ws/build/xdrive_control/build', '--no-deps', 'symlink_data'], 'cwd': '/home/ironton/ros2_ws/build/xdrive_control', 'env': {'LESSOPEN': '| /usr/bin/lesspipe %s', 'USER': 'ironton', 'SSH_CLIENT': 'fe80::1c5e:a9bc:82b:8e19%wlP1p1s0 50388 22', 'XDG_SESSION_TYPE': 'tty', 'GIT_ASKPASS': '/home/ironton/.vscode-server/cli/servers/Stable-6f17636121051a53c88d3e605c491d22af2ba755/server/extensions/git/dist/askpass.sh', 'SHLVL': '1', 'LD_LIBRARY_PATH': '/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/aarch64-linux-gnu:/opt/ros/humble/lib:/home/ironton/ros2_ws/install/zed_ipc/lib:/home/ironton/ros2_ws/install/zed_topic_benchmark_component/lib:/home/ironton/ros2_ws/install/zed_topic_benchmark_interfaces/lib:/home/ironton/ros2_ws/install/zed_rgb_convert/lib:/home/ironton/ros2_ws/install/zed_aruco_localization/lib:/home/ironton/ros2_ws/install/zed_components/lib:/home/ironton/ros2_ws/install/rviz_plugin_zed_od/lib', 'BROWSER': '/home/ironton/.vscode-server/cli/servers/Stable-6f17636121051a53c88d3e605c491d22af2ba755/server/bin/helpers/browser.sh', 'MOTD_SHOWN': 'pam', 'HOME': '/home/ironton', 'OLDPWD': '/home/ironton/ros2_ws/src', 'TERM_PROGRAM_VERSION': '1.103.2', 'VSCODE_IPC_HOOK_CLI': '/run/user/1000/vscode-ipc-43006d61-479d-45aa-a8e8-0104aaa904e6.sock', 'ROS_PYTHON_VERSION': '3', 'VSCODE_GIT_ASKPASS_MAIN': '/home/ironton/.vscode-server/cli/servers/Stable-6f17636121051a53c88d3e605c491d22af2ba755/server/extensions/git/dist/askpass-main.js', 'VSCODE_GIT_ASKPASS_NODE': '/home/ironton/.vscode-server/cli/servers/Stable-6f17636121051a53c88d3e605c491d22af2ba755/server/node', 'SSL_CERT_FILE': '/usr/lib/ssl/certs/ca-certificates.crt', 'DBUS_SESSION_BUS_ADDRESS': 'unix:path=/run/user/1000/bus', 'COLORTERM': 'truecolor', 'COLCON_PREFIX_PATH': '/home/ironton/ros2_ws/install', 'ROS_DISTRO': 'humble', 'LOGNAME': 'ironton', '_': '/usr/bin/colcon', 'ROS_VERSION': '2', 'XDG_SESSION_CLASS': 'user', 'TERM': 'xterm-256color', 'XDG_SESSION_ID': '3', 'ROS_LOCALHOST_ONLY': '0', 'PATH': '/opt/ros/humble/bin:/home/ironton/.local/bin:/home/ironton/.vscode-server/cli/servers/Stable-6f17636121051a53c88d3e605c491d22af2ba755/server/bin/remote-cli:/home/ironton/.local/bin:/home/ironton/ros2_ws/install/motor_control/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/home/ironton/.vscode-server/data/User/globalStorage/github.copilot-chat/debugCommand', 'XDG_RUNTIME_DIR': '/run/user/1000', 'SSL_CERT_DIR': '/usr/lib/ssl/certs', 'LANG': 'en_US.UTF-8', 'LS_COLORS': 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:', 'VSCODE_GIT_IPC_HANDLE': '/run/user/1000/vscode-git-f4ed07b7a4.sock', 'TERM_PROGRAM': 'vscode', 'AMENT_PREFIX_PATH': '/opt/ros/humble:/home/ironton/ros2_ws/install/zed_ros2:/home/ironton/ros2_ws/install/zed_robot_integration:/home/ironton/ros2_ws/install/zed_ipc:/home/ironton/ros2_ws/install/zed_multi_camera:/home/ironton/ros2_ws/install/zed_display_rviz2:/home/ironton/ros2_ws/install/zed_depth_to_laserscan:/home/ironton/ros2_ws/install/zed_wrapper:/home/ironton/ros2_ws/install/zed_tutorial_video:/home/ironton/ros2_ws/install/zed_tutorial_pos_tracking:/home/ironton/ros2_ws/install/zed_tutorial_depth:/home/ironton/ros2_ws/install/zed_topic_benchmark:/home/ironton/ros2_ws/install/zed_topic_benchmark_component:/home/ironton/ros2_ws/install/zed_topic_benchmark_interfaces:/home/ironton/ros2_ws/install/zed_rgb_convert:/home/ironton/ros2_ws/install/zed_aruco_localization:/home/ironton/ros2_ws/install/zed_components:/home/ironton/ros2_ws/install/rviz_plugin_zed_od:/home/ironton/ros2_ws/install/motor_control', 'SHELL': '/bin/bash', 'LESSCLOSE': '/usr/bin/lesspipe %s %s', 'VSCODE_GIT_ASKPASS_EXTRA_ARGS': '', 'GIT_PAGER': 'cat', 'PWD': '/home/ironton/ros2_ws/build/xdrive_control', 'LC_ALL': 'en_US.UTF-8', 'SSH_CONNECTION': 'fe80::1c5e:a9bc:82b:8e19%wlP1p1s0 50388 fe80::cbc8:3fa7:4bfe:e76%wlP1p1s0 22', 'XDG_DATA_DIRS': '/usr/share/gnome:/usr/local/share:/usr/share:/var/lib/snapd/desktop', 'PYTHONPATH': '/home/ironton/ros2_ws/build/xdrive_control/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/ironton/ros2_ws/install/xdrive_control/lib/python3.10/site-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages:/home/ironton/ros2_ws/install/zed_topic_benchmark_interfaces/local/lib/python3.10/dist-packages:/home/ironton/ros2_ws/install/motor_control/lib/python3.10/site-packages', 'COLCON': '1', 'CMAKE_PREFIX_PATH': '/home/ironton/ros2_ws/install/zed_ros2:/home/ironton/ros2_ws/install/zed_robot_integration:/home/ironton/ros2_ws/install/zed_ipc:/home/ironton/ros2_ws/install/zed_multi_camera:/home/ironton/ros2_ws/install/zed_display_rviz2:/home/ironton/ros2_ws/install/zed_depth_to_laserscan:/home/ironton/ros2_ws/install/zed_wrapper:/home/ironton/ros2_ws/install/zed_tutorial_video:/home/ironton/ros2_ws/install/zed_tutorial_pos_tracking:/home/ironton/ros2_ws/install/zed_tutorial_depth:/home/ironton/ros2_ws/install/zed_topic_benchmark:/home/ironton/ros2_ws/install/zed_topic_benchmark_component:/home/ironton/ros2_ws/install/zed_topic_benchmark_interfaces:/home/ironton/ros2_ws/install/zed_rgb_convert:/home/ironton/ros2_ws/install/zed_aruco_localization:/home/ironton/ros2_ws/install/zed_components:/home/ironton/ros2_ws/install/rviz_plugin_zed_od:/home/ironton/ros2_ws/install/motor_control'}, 'shell': False}
+[1.711445] (-) TimerEvent: {}
+[1.811984] (-) TimerEvent: {}
+[1.912568] (-) TimerEvent: {}
+[2.013100] (-) TimerEvent: {}
+[2.113623] (-) TimerEvent: {}
+[2.174281] (xdrive_control) StdoutLine: {'line': b'running develop\n'}
+[2.213757] (-) TimerEvent: {}
+[2.314265] (-) TimerEvent: {}
+[2.414757] (-) TimerEvent: {}
+[2.474760] (xdrive_control) StdoutLine: {'line': b'running egg_info\n'}
+[2.475138] (xdrive_control) StdoutLine: {'line': b'creating xdrive_control.egg-info\n'}
+[2.475308] (xdrive_control) StdoutLine: {'line': b'writing xdrive_control.egg-info/PKG-INFO\n'}
+[2.475743] (xdrive_control) StdoutLine: {'line': b'writing dependency_links to xdrive_control.egg-info/dependency_links.txt\n'}
+[2.475993] (xdrive_control) StdoutLine: {'line': b'writing entry points to xdrive_control.egg-info/entry_points.txt\n'}
+[2.476176] (xdrive_control) StdoutLine: {'line': b'writing requirements to xdrive_control.egg-info/requires.txt\n'}
+[2.476314] (xdrive_control) StdoutLine: {'line': b'writing top-level names to xdrive_control.egg-info/top_level.txt\n'}
+[2.476756] (xdrive_control) StdoutLine: {'line': b"writing manifest file 'xdrive_control.egg-info/SOURCES.txt'\n"}
+[2.479752] (xdrive_control) StdoutLine: {'line': b"reading manifest file 'xdrive_control.egg-info/SOURCES.txt'\n"}
+[2.480849] (xdrive_control) StdoutLine: {'line': b"writing manifest file 'xdrive_control.egg-info/SOURCES.txt'\n"}
+[2.514865] (-) TimerEvent: {}
+[2.578148] (xdrive_control) StdoutLine: {'line': b'running build_ext\n'}
+[2.578578] (xdrive_control) StdoutLine: {'line': b'Creating /home/ironton/ros2_ws/install/xdrive_control/lib/python3.10/site-packages/xdrive-control.egg-link (link to .)\n'}
+[2.580273] (xdrive_control) StdoutLine: {'line': b'Installing xdrive_node script to /home/ironton/ros2_ws/install/xdrive_control/lib/xdrive_control\n'}
+[2.580829] (xdrive_control) StdoutLine: {'line': b'\n'}
+[2.580982] (xdrive_control) StdoutLine: {'line': b'Installed /home/ironton/ros2_ws/build/xdrive_control\n'}
+[2.581098] (xdrive_control) StdoutLine: {'line': b'running symlink_data\n'}
+[2.581237] (xdrive_control) StdoutLine: {'line': b'creating /home/ironton/ros2_ws/install/xdrive_control/share/ament_index\n'}
+[2.581395] (xdrive_control) StdoutLine: {'line': b'creating /home/ironton/ros2_ws/install/xdrive_control/share/ament_index/resource_index\n'}
+[2.581528] (xdrive_control) StdoutLine: {'line': b'creating /home/ironton/ros2_ws/install/xdrive_control/share/ament_index/resource_index/packages\n'}
+[2.581642] (xdrive_control) StdoutLine: {'line': b'symbolically linking /home/ironton/ros2_ws/build/xdrive_control/resource/xdrive_control -> /home/ironton/ros2_ws/install/xdrive_control/share/ament_index/resource_index/packages\n'}
+[2.581782] (xdrive_control) StdoutLine: {'line': b'symbolically linking /home/ironton/ros2_ws/build/xdrive_control/package.xml -> /home/ironton/ros2_ws/install/xdrive_control/share/xdrive_control\n'}
+[2.581937] (xdrive_control) StdoutLine: {'line': b'creating /home/ironton/ros2_ws/install/xdrive_control/share/xdrive_control/launch\n'}
+[2.582070] (xdrive_control) StdoutLine: {'line': b'symbolically linking /home/ironton/ros2_ws/build/xdrive_control/launch/xdrive_node.launch.py -> /home/ironton/ros2_ws/install/xdrive_control/share/xdrive_control/launch\n'}
+[2.614995] (-) TimerEvent: {}
+[2.663120] (xdrive_control) CommandEnded: {'returncode': 0}
+[2.715350] (-) TimerEvent: {}
+[2.748018] (xdrive_control) JobEnded: {'identifier': 'xdrive_control', 'rc': 0}
+[2.751838] (-) EventReactorShutdown: {}

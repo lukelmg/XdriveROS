@@ -1,0 +1,85 @@
+[0.039s] Invoking command in '/home/ironton/ros2_ws/build/zed_ipc': AMENT_PREFIX_PATH=/home/ironton/ros2_ws/install/zed_multi_camera:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/ironton/ros2_ws/install/zed_multi_camera:/home/ironton/ros2_ws/install/zed_wrapper:/home/ironton/ros2_ws/install/zed_components:/home/ironton/ros2_ws/install/zed_ros2:/opt/ros/humble /usr/bin/cmake /home/ironton/ros2_ws/src/zed-ros2-examples/tutorials/zed_ipc -DCMAKE_BUILD_TYPE=Release -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/ironton/ros2_ws/install/zed_ipc
+[0.520s] -- The C compiler identification is GNU 11.4.0
+[0.520s] -- The CXX compiler identification is GNU 11.4.0
+[0.520s] -- Detecting C compiler ABI info
+[0.556s] -- Detecting C compiler ABI info - done
+[0.577s] -- Check for working C compiler: /usr/bin/cc - skipped
+[0.577s] -- Detecting C compile features
+[0.578s] -- Detecting C compile features - done
+[0.587s] -- Detecting CXX compiler ABI info
+[0.959s] -- Detecting CXX compiler ABI info - done
+[0.973s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[0.974s] -- Detecting CXX compile features
+[0.976s] -- Detecting CXX compile features - done
+[0.981s] -- Found ament_cmake_auto: 1.3.12 (/opt/ros/humble/share/ament_cmake_auto/cmake)
+[1.336s] -- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter 
+[1.490s] -- Override CMake install command with custom implementation using symlinks instead of copying resources
+[1.787s] -- Found rosidl_generator_c: 3.1.7 (/opt/ros/humble/share/rosidl_generator_c/cmake)
+[1.798s] -- Found rosidl_adapter: 3.1.7 (/opt/ros/humble/share/rosidl_adapter/cmake)
+[1.816s] -- Found rosidl_generator_cpp: 3.1.7 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)
+[1.842s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[1.877s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[1.966s] -- Found rmw_implementation_cmake: 6.1.2 (/opt/ros/humble/share/rmw_implementation_cmake/cmake)
+[1.972s] -- Found rmw_fastrtps_cpp: 6.2.8 (/opt/ros/humble/share/rmw_fastrtps_cpp/cmake)
+[2.136s] -- Found OpenSSL: /usr/lib/aarch64-linux-gnu/libcrypto.so (found version "3.0.2")  
+[2.202s] -- Found FastRTPS: /opt/ros/humble/include  
+[2.284s] -- Using RMW implementation 'rmw_fastrtps_cpp' as default
+[2.302s] -- Looking for pthread.h
+[2.455s] -- Looking for pthread.h - found
+[2.465s] -- Performing Test CMAKE_HAVE_LIBC_PTHREAD
+[2.606s] -- Performing Test CMAKE_HAVE_LIBC_PTHREAD - Success
+[2.608s] -- Found Threads: TRUE  
+[2.817s] -- Found ament_lint_auto: 0.12.14 (/opt/ros/humble/share/ament_lint_auto/cmake)
+[2.865s] -- Added test 'copyright' to check source files copyright and LICENSE
+[2.867s] -- Added test 'cppcheck' to perform static code analysis on C / C++ code
+[2.868s] -- Configured cppcheck include dirs: /home/ironton/ros2_ws/src/zed-ros2-examples/tutorials/zed_ipc/src/include;/home/ironton/ros2_ws/src/zed-ros2-examples/tutorials/zed_ipc/src/component/include;/home/ironton/ros2_ws/src/zed-ros2-examples/tutorials/zed_ipc/src/components/include
+[2.868s] -- Configured cppcheck exclude dirs and/or files: 
+[2.871s] -- Added test 'cpplint' to check C / C++ code against the Google style
+[2.871s] -- Configured cpplint exclude dirs and/or files: 
+[2.872s] -- Added test 'flake8' to check Python code syntax and style conventions
+[2.874s] -- Added test 'lint_cmake' to check CMake code style
+[2.877s] -- Added test 'pep257' to check Python code against some of the docstring style conventions in PEP 257
+[2.877s] -- Added test 'uncrustify' to check C / C++ code style
+[2.878s] -- Configured uncrustify additional arguments: 
+[2.879s] -- Added test 'xmllint' to check XML markup files
+[2.881s] -- Added test 'clang_format' to check C / C++ code style
+[2.889s] -- Configuring done
+[2.915s] -- Generating done
+[2.924s] -- Build files have been written to: /home/ironton/ros2_ws/build/zed_ipc
+[2.960s] Invoked command in '/home/ironton/ros2_ws/build/zed_ipc' returned '0': AMENT_PREFIX_PATH=/home/ironton/ros2_ws/install/zed_multi_camera:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/ironton/ros2_ws/install/zed_multi_camera:/home/ironton/ros2_ws/install/zed_wrapper:/home/ironton/ros2_ws/install/zed_components:/home/ironton/ros2_ws/install/zed_ros2:/opt/ros/humble /usr/bin/cmake /home/ironton/ros2_ws/src/zed-ros2-examples/tutorials/zed_ipc -DCMAKE_BUILD_TYPE=Release -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/ironton/ros2_ws/install/zed_ipc
+[2.961s] Invoking command in '/home/ironton/ros2_ws/build/zed_ipc': AMENT_PREFIX_PATH=/home/ironton/ros2_ws/install/zed_multi_camera:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/ironton/ros2_ws/install/zed_multi_camera:/home/ironton/ros2_ws/install/zed_wrapper:/home/ironton/ros2_ws/install/zed_components:/home/ironton/ros2_ws/install/zed_ros2:/opt/ros/humble /usr/bin/cmake --build /home/ironton/ros2_ws/build/zed_ipc -- -j6 -l6
+[3.062s] [ 33%] [32mBuilding CXX object CMakeFiles/pointcloud_component.dir/src/components/src/pointcloud_component.cpp.o[0m
+[3.068s] [ 66%] [32mBuilding CXX object CMakeFiles/pointcloud_component.dir/src/components/src/winavg.cpp.o[0m
+[26.162s] [100%] [32m[1mLinking CXX shared library libpointcloud_component.so[0m
+[26.475s] [100%] Built target pointcloud_component
+[26.497s] Invoked command in '/home/ironton/ros2_ws/build/zed_ipc' returned '0': AMENT_PREFIX_PATH=/home/ironton/ros2_ws/install/zed_multi_camera:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/ironton/ros2_ws/install/zed_multi_camera:/home/ironton/ros2_ws/install/zed_wrapper:/home/ironton/ros2_ws/install/zed_components:/home/ironton/ros2_ws/install/zed_ros2:/opt/ros/humble /usr/bin/cmake --build /home/ironton/ros2_ws/build/zed_ipc -- -j6 -l6
+[26.501s] Invoking command in '/home/ironton/ros2_ws/build/zed_ipc': AMENT_PREFIX_PATH=/home/ironton/ros2_ws/install/zed_multi_camera:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/ironton/ros2_ws/install/zed_multi_camera:/home/ironton/ros2_ws/install/zed_wrapper:/home/ironton/ros2_ws/install/zed_components:/home/ironton/ros2_ws/install/zed_ros2:/opt/ros/humble /usr/bin/cmake --install /home/ironton/ros2_ws/build/zed_ipc
+[26.515s] -- Install configuration: "Release"
+[26.516s] -- Execute custom install script
+[26.516s] -- Symlinking: /home/ironton/ros2_ws/install/zed_ipc/lib/libpointcloud_component.so
+[26.535s] -- Symlinking: /home/ironton/ros2_ws/install/zed_ipc/include/zed_ipc//ipc_visibility_control.hpp
+[26.555s] -- Symlinking: /home/ironton/ros2_ws/install/zed_ipc/include/zed_ipc//pointcloud_component.hpp
+[26.573s] -- Symlinking: /home/ironton/ros2_ws/install/zed_ipc/include/zed_ipc//winavg.hpp
+[26.592s] -- Symlinking: /home/ironton/ros2_ws/install/zed_ipc/share/zed_ipc/launch/zed_ipc.launch.py
+[26.613s] -- Symlinking: /home/ironton/ros2_ws/install/zed_ipc/share/zed_ipc/environment/library_path.sh
+[26.631s] -- Symlinking: /home/ironton/ros2_ws/install/zed_ipc/share/zed_ipc/environment/library_path.dsv
+[26.652s] -- Symlinking: /home/ironton/ros2_ws/install/zed_ipc/share/ament_index/resource_index/package_run_dependencies/zed_ipc
+[26.672s] -- Symlinking: /home/ironton/ros2_ws/install/zed_ipc/share/ament_index/resource_index/parent_prefix_path/zed_ipc
+[26.692s] -- Symlinking: /home/ironton/ros2_ws/install/zed_ipc/share/zed_ipc/environment/ament_prefix_path.sh
+[26.710s] -- Symlinking: /home/ironton/ros2_ws/install/zed_ipc/share/zed_ipc/environment/ament_prefix_path.dsv
+[26.731s] -- Symlinking: /home/ironton/ros2_ws/install/zed_ipc/share/zed_ipc/environment/path.sh
+[26.750s] -- Symlinking: /home/ironton/ros2_ws/install/zed_ipc/share/zed_ipc/environment/path.dsv
+[26.771s] -- Symlinking: /home/ironton/ros2_ws/install/zed_ipc/share/zed_ipc/local_setup.bash
+[26.788s] -- Symlinking: /home/ironton/ros2_ws/install/zed_ipc/share/zed_ipc/local_setup.sh
+[26.808s] -- Symlinking: /home/ironton/ros2_ws/install/zed_ipc/share/zed_ipc/local_setup.zsh
+[26.828s] -- Symlinking: /home/ironton/ros2_ws/install/zed_ipc/share/zed_ipc/local_setup.dsv
+[26.849s] -- Symlinking: /home/ironton/ros2_ws/install/zed_ipc/share/zed_ipc/package.dsv
+[26.873s] -- Symlinking: /home/ironton/ros2_ws/install/zed_ipc/share/ament_index/resource_index/packages/zed_ipc
+[26.896s] -- Symlinking: /home/ironton/ros2_ws/install/zed_ipc/share/ament_index/resource_index/rclcpp_components/zed_ipc
+[26.919s] -- Symlinking: /home/ironton/ros2_ws/install/zed_ipc/share/zed_ipc/cmake/ament_cmake_export_include_directories-extras.cmake
+[26.941s] -- Symlinking: /home/ironton/ros2_ws/install/zed_ipc/share/zed_ipc/cmake/ament_cmake_export_libraries-extras.cmake
+[26.960s] -- Symlinking: /home/ironton/ros2_ws/install/zed_ipc/share/zed_ipc/cmake/ament_cmake_export_dependencies-extras.cmake
+[26.979s] -- Symlinking: /home/ironton/ros2_ws/install/zed_ipc/share/zed_ipc/cmake/zed_ipcConfig.cmake
+[27.001s] -- Symlinking: /home/ironton/ros2_ws/install/zed_ipc/share/zed_ipc/cmake/zed_ipcConfig-version.cmake
+[27.022s] -- Symlinking: /home/ironton/ros2_ws/install/zed_ipc/share/zed_ipc/package.xml
+[27.053s] Invoked command in '/home/ironton/ros2_ws/build/zed_ipc' returned '0': AMENT_PREFIX_PATH=/home/ironton/ros2_ws/install/zed_multi_camera:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/ironton/ros2_ws/install/zed_multi_camera:/home/ironton/ros2_ws/install/zed_wrapper:/home/ironton/ros2_ws/install/zed_components:/home/ironton/ros2_ws/install/zed_ros2:/opt/ros/humble /usr/bin/cmake --install /home/ironton/ros2_ws/build/zed_ipc

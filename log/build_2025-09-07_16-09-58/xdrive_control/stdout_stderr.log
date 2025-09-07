@@ -1,0 +1,25 @@
+running egg_info
+writing ../../build/xdrive_control/xdrive_control.egg-info/PKG-INFO
+writing dependency_links to ../../build/xdrive_control/xdrive_control.egg-info/dependency_links.txt
+writing entry points to ../../build/xdrive_control/xdrive_control.egg-info/entry_points.txt
+writing requirements to ../../build/xdrive_control/xdrive_control.egg-info/requires.txt
+writing top-level names to ../../build/xdrive_control/xdrive_control.egg-info/top_level.txt
+reading manifest file '../../build/xdrive_control/xdrive_control.egg-info/SOURCES.txt'
+writing manifest file '../../build/xdrive_control/xdrive_control.egg-info/SOURCES.txt'
+running build
+running build_py
+copying xdrive_control/xdrive_node.py -> /home/ironton/ros2_ws/build/xdrive_control/build/lib/xdrive_control
+copying xdrive_control/drivebase.py -> /home/ironton/ros2_ws/build/xdrive_control/build/lib/xdrive_control
+running install
+running install_lib
+copying /home/ironton/ros2_ws/build/xdrive_control/build/lib/xdrive_control/xdrive_node.py -> /home/ironton/ros2_ws/install/xdrive_control/lib/python3.10/site-packages/xdrive_control
+copying /home/ironton/ros2_ws/build/xdrive_control/build/lib/xdrive_control/drivebase.py -> /home/ironton/ros2_ws/install/xdrive_control/lib/python3.10/site-packages/xdrive_control
+byte-compiling /home/ironton/ros2_ws/install/xdrive_control/lib/python3.10/site-packages/xdrive_control/xdrive_node.py to xdrive_node.cpython-310.pyc
+byte-compiling /home/ironton/ros2_ws/install/xdrive_control/lib/python3.10/site-packages/xdrive_control/drivebase.py to drivebase.cpython-310.pyc
+running install_data
+running install_egg_info
+removing '/home/ironton/ros2_ws/install/xdrive_control/lib/python3.10/site-packages/xdrive_control-0.1.0-py3.10.egg-info' (and everything under it)
+Copying ../../build/xdrive_control/xdrive_control.egg-info to /home/ironton/ros2_ws/install/xdrive_control/lib/python3.10/site-packages/xdrive_control-0.1.0-py3.10.egg-info
+running install_scripts
+Installing xdrive_node script to /home/ironton/ros2_ws/install/xdrive_control/bin
+writing list of installed files to '/home/ironton/ros2_ws/build/xdrive_control/install.log'

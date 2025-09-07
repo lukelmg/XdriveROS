@@ -1,0 +1,35 @@
+[0.045s] Invoking command in '/home/ironton/ros2_ws/src/build/zed_tutorial_video': /usr/bin/cmake /home/ironton/ros2_ws/src/zed-ros2-examples/tutorials/zed_video_tutorial -DCMAKE_INSTALL_PREFIX=/home/ironton/ros2_ws/src/install/zed_tutorial_video
+[1.592s] -- The C compiler identification is GNU 11.4.0
+[1.592s] -- The CXX compiler identification is GNU 11.4.0
+[1.592s] -- Detecting C compiler ABI info
+[1.593s] -- Detecting C compiler ABI info - done
+[1.594s] -- Check for working C compiler: /usr/bin/cc - skipped
+[1.594s] -- Detecting C compile features
+[1.594s] -- Detecting C compile features - done
+[1.594s] -- Detecting CXX compiler ABI info
+[1.594s] -- Detecting CXX compiler ABI info - done
+[1.594s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[1.594s] -- Detecting CXX compile features
+[1.594s] -- Detecting CXX compile features - done
+[1.594s] -- Configuring incomplete, errors occurred!
+[1.594s] See also "/home/ironton/ros2_ws/src/build/zed_tutorial_video/CMakeFiles/CMakeOutput.log".
+[1.595s] [0m* ROS2 distro variable not set. Trying to figure it out...[0m
+[1.595s] [0m*** WARNING *** ROS2 distro is unknown. This package could not work correctly.[0m
+[1.595s] [31mCMake Error at CMakeLists.txt:63 (find_package):
+[1.595s]   By not providing "Findament_cmake_auto.cmake" in CMAKE_MODULE_PATH this
+[1.595s]   project has asked CMake to find a package configuration file provided by
+[1.595s]   "ament_cmake_auto", but CMake did not find one.
+[1.595s] 
+[1.596s]   Could not find a package configuration file provided by "ament_cmake_auto"
+[1.597s]   with any of the following names:
+[1.598s] 
+[1.599s]     ament_cmake_autoConfig.cmake
+[1.600s]     ament_cmake_auto-config.cmake
+[1.600s] 
+[1.602s]   Add the installation prefix of "ament_cmake_auto" to CMAKE_PREFIX_PATH or
+[1.602s]   set "ament_cmake_auto_DIR" to a directory containing one of the above
+[1.602s]   files.  If "ament_cmake_auto" provides a separate development package or
+[1.602s]   SDK, be sure it has been installed.
+[1.602s] 
+[1.602s] [0m
+[1.608s] Invoked command in '/home/ironton/ros2_ws/src/build/zed_tutorial_video' returned '1': /usr/bin/cmake /home/ironton/ros2_ws/src/zed-ros2-examples/tutorials/zed_video_tutorial -DCMAKE_INSTALL_PREFIX=/home/ironton/ros2_ws/src/install/zed_tutorial_video

@@ -1,0 +1,87 @@
+[0.036s] Invoking command in '/home/ironton/ros2_ws/src/build/zed_ipc': AMENT_PREFIX_PATH=/home/ironton/ros2_ws/src/install/zed_multi_camera:/home/ironton/ros2_ws/src/install/zed_wrapper:/home/ironton/ros2_ws/src/install/zed_components:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/ironton/ros2_ws/src/install/zed_multi_camera:/home/ironton/ros2_ws/src/install/zed_wrapper:/home/ironton/ros2_ws/src/install/zed_components:/home/ironton/ros2_ws/install/zed_ros2:/home/ironton/ros2_ws/install/zed_robot_integration:/home/ironton/ros2_ws/install/zed_ipc:/home/ironton/ros2_ws/install/zed_multi_camera:/home/ironton/ros2_ws/install/zed_display_rviz2:/home/ironton/ros2_ws/install/zed_depth_to_laserscan:/home/ironton/ros2_ws/install/zed_wrapper:/home/ironton/ros2_ws/install/zed_tutorial_video:/home/ironton/ros2_ws/install/zed_tutorial_pos_tracking:/home/ironton/ros2_ws/install/zed_tutorial_depth:/home/ironton/ros2_ws/install/zed_topic_benchmark:/home/ironton/ros2_ws/install/zed_topic_benchmark_component:/home/ironton/ros2_ws/install/zed_topic_benchmark_interfaces:/home/ironton/ros2_ws/install/zed_rgb_convert:/home/ironton/ros2_ws/install/zed_aruco_localization:/home/ironton/ros2_ws/install/zed_components:/home/ironton/ros2_ws/install/rviz_plugin_zed_od:/opt/ros/humble LD_LIBRARY_PATH=/home/ironton/ros2_ws/src/install/zed_components/lib:${LD_LIBRARY_PATH} /usr/bin/cmake /home/ironton/ros2_ws/src/zed-ros2-examples/tutorials/zed_ipc -DCMAKE_INSTALL_PREFIX=/home/ironton/ros2_ws/src/install/zed_ipc
+[0.180s] -- The C compiler identification is GNU 11.4.0
+[0.298s] -- The CXX compiler identification is GNU 11.4.0
+[0.316s] -- Detecting C compiler ABI info
+[0.491s] -- Detecting C compiler ABI info - done
+[0.503s] -- Check for working C compiler: /usr/bin/cc - skipped
+[0.503s] -- Detecting C compile features
+[0.503s] -- Detecting C compile features - done
+[0.510s] -- Detecting CXX compiler ABI info
+[0.736s] -- Detecting CXX compiler ABI info - done
+[0.743s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[0.743s] -- Detecting CXX compile features
+[0.744s] -- Detecting CXX compile features - done
+[0.752s] -- Found ament_cmake_auto: 1.3.12 (/opt/ros/humble/share/ament_cmake_auto/cmake)
+[1.111s] -- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter 
+[1.611s] -- Found rosidl_generator_c: 3.1.7 (/opt/ros/humble/share/rosidl_generator_c/cmake)
+[1.626s] -- Found rosidl_adapter: 3.1.7 (/opt/ros/humble/share/rosidl_adapter/cmake)
+[1.649s] -- Found rosidl_generator_cpp: 3.1.7 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)
+[1.680s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[1.721s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[1.837s] -- Found rmw_implementation_cmake: 6.1.2 (/opt/ros/humble/share/rmw_implementation_cmake/cmake)
+[1.846s] -- Found rmw_fastrtps_cpp: 6.2.8 (/opt/ros/humble/share/rmw_fastrtps_cpp/cmake)
+[2.047s] -- Found OpenSSL: /usr/lib/aarch64-linux-gnu/libcrypto.so (found version "3.0.2")  
+[2.102s] -- Found FastRTPS: /opt/ros/humble/include  
+[2.188s] -- Using RMW implementation 'rmw_fastrtps_cpp' as default
+[2.214s] -- Looking for pthread.h
+[2.355s] -- Looking for pthread.h - found
+[2.355s] -- Performing Test CMAKE_HAVE_LIBC_PTHREAD
+[2.490s] -- Performing Test CMAKE_HAVE_LIBC_PTHREAD - Success
+[2.492s] -- Found Threads: TRUE  
+[2.734s] -- Found ament_lint_auto: 0.12.14 (/opt/ros/humble/share/ament_lint_auto/cmake)
+[2.819s] -- Added test 'copyright' to check source files copyright and LICENSE
+[2.822s] -- Added test 'cppcheck' to perform static code analysis on C / C++ code
+[2.822s] -- Configured cppcheck include dirs: /home/ironton/ros2_ws/src/zed-ros2-examples/tutorials/zed_ipc/src/include;/home/ironton/ros2_ws/src/zed-ros2-examples/tutorials/zed_ipc/src/component/include;/home/ironton/ros2_ws/src/zed-ros2-examples/tutorials/zed_ipc/src/components/include
+[2.822s] -- Configured cppcheck exclude dirs and/or files: 
+[2.825s] -- Added test 'cpplint' to check C / C++ code against the Google style
+[2.825s] -- Configured cpplint exclude dirs and/or files: 
+[2.826s] -- Added test 'flake8' to check Python code syntax and style conventions
+[2.828s] -- Added test 'lint_cmake' to check CMake code style
+[2.830s] -- Added test 'pep257' to check Python code against some of the docstring style conventions in PEP 257
+[2.832s] -- Added test 'uncrustify' to check C / C++ code style
+[2.832s] -- Configured uncrustify additional arguments: 
+[2.834s] -- Added test 'xmllint' to check XML markup files
+[2.837s] -- Added test 'clang_format' to check C / C++ code style
+[2.843s] -- Configuring done
+[2.868s] -- Generating done
+[2.877s] -- Build files have been written to: /home/ironton/ros2_ws/src/build/zed_ipc
+[2.906s] Invoked command in '/home/ironton/ros2_ws/src/build/zed_ipc' returned '0': AMENT_PREFIX_PATH=/home/ironton/ros2_ws/src/install/zed_multi_camera:/home/ironton/ros2_ws/src/install/zed_wrapper:/home/ironton/ros2_ws/src/install/zed_components:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/ironton/ros2_ws/src/install/zed_multi_camera:/home/ironton/ros2_ws/src/install/zed_wrapper:/home/ironton/ros2_ws/src/install/zed_components:/home/ironton/ros2_ws/install/zed_ros2:/home/ironton/ros2_ws/install/zed_robot_integration:/home/ironton/ros2_ws/install/zed_ipc:/home/ironton/ros2_ws/install/zed_multi_camera:/home/ironton/ros2_ws/install/zed_display_rviz2:/home/ironton/ros2_ws/install/zed_depth_to_laserscan:/home/ironton/ros2_ws/install/zed_wrapper:/home/ironton/ros2_ws/install/zed_tutorial_video:/home/ironton/ros2_ws/install/zed_tutorial_pos_tracking:/home/ironton/ros2_ws/install/zed_tutorial_depth:/home/ironton/ros2_ws/install/zed_topic_benchmark:/home/ironton/ros2_ws/install/zed_topic_benchmark_component:/home/ironton/ros2_ws/install/zed_topic_benchmark_interfaces:/home/ironton/ros2_ws/install/zed_rgb_convert:/home/ironton/ros2_ws/install/zed_aruco_localization:/home/ironton/ros2_ws/install/zed_components:/home/ironton/ros2_ws/install/rviz_plugin_zed_od:/opt/ros/humble LD_LIBRARY_PATH=/home/ironton/ros2_ws/src/install/zed_components/lib:${LD_LIBRARY_PATH} /usr/bin/cmake /home/ironton/ros2_ws/src/zed-ros2-examples/tutorials/zed_ipc -DCMAKE_INSTALL_PREFIX=/home/ironton/ros2_ws/src/install/zed_ipc
+[2.908s] Invoking command in '/home/ironton/ros2_ws/src/build/zed_ipc': AMENT_PREFIX_PATH=/home/ironton/ros2_ws/src/install/zed_multi_camera:/home/ironton/ros2_ws/src/install/zed_wrapper:/home/ironton/ros2_ws/src/install/zed_components:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/ironton/ros2_ws/src/install/zed_multi_camera:/home/ironton/ros2_ws/src/install/zed_wrapper:/home/ironton/ros2_ws/src/install/zed_components:/home/ironton/ros2_ws/install/zed_ros2:/home/ironton/ros2_ws/install/zed_robot_integration:/home/ironton/ros2_ws/install/zed_ipc:/home/ironton/ros2_ws/install/zed_multi_camera:/home/ironton/ros2_ws/install/zed_display_rviz2:/home/ironton/ros2_ws/install/zed_depth_to_laserscan:/home/ironton/ros2_ws/install/zed_wrapper:/home/ironton/ros2_ws/install/zed_tutorial_video:/home/ironton/ros2_ws/install/zed_tutorial_pos_tracking:/home/ironton/ros2_ws/install/zed_tutorial_depth:/home/ironton/ros2_ws/install/zed_topic_benchmark:/home/ironton/ros2_ws/install/zed_topic_benchmark_component:/home/ironton/ros2_ws/install/zed_topic_benchmark_interfaces:/home/ironton/ros2_ws/install/zed_rgb_convert:/home/ironton/ros2_ws/install/zed_aruco_localization:/home/ironton/ros2_ws/install/zed_components:/home/ironton/ros2_ws/install/rviz_plugin_zed_od:/opt/ros/humble LD_LIBRARY_PATH=/home/ironton/ros2_ws/src/install/zed_components/lib:${LD_LIBRARY_PATH} /usr/bin/cmake --build /home/ironton/ros2_ws/src/build/zed_ipc -- -j6 -l6
+[3.010s] [ 66%] [32mBuilding CXX object CMakeFiles/pointcloud_component.dir/src/components/src/pointcloud_component.cpp.o[0m
+[3.010s] [ 66%] [32mBuilding CXX object CMakeFiles/pointcloud_component.dir/src/components/src/winavg.cpp.o[0m
+[27.513s] [100%] [32m[1mLinking CXX shared library libpointcloud_component.so[0m
+[27.820s] [100%] Built target pointcloud_component
+[27.849s] Invoked command in '/home/ironton/ros2_ws/src/build/zed_ipc' returned '0': AMENT_PREFIX_PATH=/home/ironton/ros2_ws/src/install/zed_multi_camera:/home/ironton/ros2_ws/src/install/zed_wrapper:/home/ironton/ros2_ws/src/install/zed_components:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/ironton/ros2_ws/src/install/zed_multi_camera:/home/ironton/ros2_ws/src/install/zed_wrapper:/home/ironton/ros2_ws/src/install/zed_components:/home/ironton/ros2_ws/install/zed_ros2:/home/ironton/ros2_ws/install/zed_robot_integration:/home/ironton/ros2_ws/install/zed_ipc:/home/ironton/ros2_ws/install/zed_multi_camera:/home/ironton/ros2_ws/install/zed_display_rviz2:/home/ironton/ros2_ws/install/zed_depth_to_laserscan:/home/ironton/ros2_ws/install/zed_wrapper:/home/ironton/ros2_ws/install/zed_tutorial_video:/home/ironton/ros2_ws/install/zed_tutorial_pos_tracking:/home/ironton/ros2_ws/install/zed_tutorial_depth:/home/ironton/ros2_ws/install/zed_topic_benchmark:/home/ironton/ros2_ws/install/zed_topic_benchmark_component:/home/ironton/ros2_ws/install/zed_topic_benchmark_interfaces:/home/ironton/ros2_ws/install/zed_rgb_convert:/home/ironton/ros2_ws/install/zed_aruco_localization:/home/ironton/ros2_ws/install/zed_components:/home/ironton/ros2_ws/install/rviz_plugin_zed_od:/opt/ros/humble LD_LIBRARY_PATH=/home/ironton/ros2_ws/src/install/zed_components/lib:${LD_LIBRARY_PATH} /usr/bin/cmake --build /home/ironton/ros2_ws/src/build/zed_ipc -- -j6 -l6
+[27.855s] Invoking command in '/home/ironton/ros2_ws/src/build/zed_ipc': AMENT_PREFIX_PATH=/home/ironton/ros2_ws/src/install/zed_multi_camera:/home/ironton/ros2_ws/src/install/zed_wrapper:/home/ironton/ros2_ws/src/install/zed_components:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/ironton/ros2_ws/src/install/zed_multi_camera:/home/ironton/ros2_ws/src/install/zed_wrapper:/home/ironton/ros2_ws/src/install/zed_components:/home/ironton/ros2_ws/install/zed_ros2:/home/ironton/ros2_ws/install/zed_robot_integration:/home/ironton/ros2_ws/install/zed_ipc:/home/ironton/ros2_ws/install/zed_multi_camera:/home/ironton/ros2_ws/install/zed_display_rviz2:/home/ironton/ros2_ws/install/zed_depth_to_laserscan:/home/ironton/ros2_ws/install/zed_wrapper:/home/ironton/ros2_ws/install/zed_tutorial_video:/home/ironton/ros2_ws/install/zed_tutorial_pos_tracking:/home/ironton/ros2_ws/install/zed_tutorial_depth:/home/ironton/ros2_ws/install/zed_topic_benchmark:/home/ironton/ros2_ws/install/zed_topic_benchmark_component:/home/ironton/ros2_ws/install/zed_topic_benchmark_interfaces:/home/ironton/ros2_ws/install/zed_rgb_convert:/home/ironton/ros2_ws/install/zed_aruco_localization:/home/ironton/ros2_ws/install/zed_components:/home/ironton/ros2_ws/install/rviz_plugin_zed_od:/opt/ros/humble LD_LIBRARY_PATH=/home/ironton/ros2_ws/src/install/zed_components/lib:${LD_LIBRARY_PATH} /usr/bin/cmake --install /home/ironton/ros2_ws/src/build/zed_ipc
+[27.878s] -- Install configuration: "Release"
+[27.879s] -- Installing: /home/ironton/ros2_ws/src/install/zed_ipc/lib/libpointcloud_component.so
+[27.882s] -- Set runtime path of "/home/ironton/ros2_ws/src/install/zed_ipc/lib/libpointcloud_component.so" to ""
+[27.882s] -- Installing: /home/ironton/ros2_ws/src/install/zed_ipc/include/zed_ipc/
+[27.883s] -- Installing: /home/ironton/ros2_ws/src/install/zed_ipc/include/zed_ipc//ipc_visibility_control.hpp
+[27.883s] -- Up-to-date: /home/ironton/ros2_ws/src/install/zed_ipc/include/zed_ipc/
+[27.883s] -- Installing: /home/ironton/ros2_ws/src/install/zed_ipc/include/zed_ipc//winavg.hpp
+[27.883s] -- Installing: /home/ironton/ros2_ws/src/install/zed_ipc/include/zed_ipc//pointcloud_component.hpp
+[27.883s] -- Installing: /home/ironton/ros2_ws/src/install/zed_ipc/share/zed_ipc/launch
+[27.884s] -- Installing: /home/ironton/ros2_ws/src/install/zed_ipc/share/zed_ipc/launch/zed_ipc.launch.py
+[27.891s] -- Installing: /home/ironton/ros2_ws/src/install/zed_ipc/share/zed_ipc/environment/library_path.sh
+[27.891s] -- Installing: /home/ironton/ros2_ws/src/install/zed_ipc/share/zed_ipc/environment/library_path.dsv
+[27.892s] -- Installing: /home/ironton/ros2_ws/src/install/zed_ipc/share/ament_index/resource_index/package_run_dependencies/zed_ipc
+[27.892s] -- Installing: /home/ironton/ros2_ws/src/install/zed_ipc/share/ament_index/resource_index/parent_prefix_path/zed_ipc
+[27.892s] -- Installing: /home/ironton/ros2_ws/src/install/zed_ipc/share/zed_ipc/environment/ament_prefix_path.sh
+[27.893s] -- Installing: /home/ironton/ros2_ws/src/install/zed_ipc/share/zed_ipc/environment/ament_prefix_path.dsv
+[27.893s] -- Installing: /home/ironton/ros2_ws/src/install/zed_ipc/share/zed_ipc/environment/path.sh
+[27.893s] -- Installing: /home/ironton/ros2_ws/src/install/zed_ipc/share/zed_ipc/environment/path.dsv
+[27.893s] -- Installing: /home/ironton/ros2_ws/src/install/zed_ipc/share/zed_ipc/local_setup.bash
+[27.894s] -- Installing: /home/ironton/ros2_ws/src/install/zed_ipc/share/zed_ipc/local_setup.sh
+[27.894s] -- Installing: /home/ironton/ros2_ws/src/install/zed_ipc/share/zed_ipc/local_setup.zsh
+[27.894s] -- Installing: /home/ironton/ros2_ws/src/install/zed_ipc/share/zed_ipc/local_setup.dsv
+[27.895s] -- Installing: /home/ironton/ros2_ws/src/install/zed_ipc/share/zed_ipc/package.dsv
+[27.895s] -- Installing: /home/ironton/ros2_ws/src/install/zed_ipc/share/ament_index/resource_index/packages/zed_ipc
+[27.895s] -- Installing: /home/ironton/ros2_ws/src/install/zed_ipc/share/ament_index/resource_index/rclcpp_components/zed_ipc
+[27.896s] -- Installing: /home/ironton/ros2_ws/src/install/zed_ipc/share/zed_ipc/cmake/ament_cmake_export_include_directories-extras.cmake
+[27.896s] -- Installing: /home/ironton/ros2_ws/src/install/zed_ipc/share/zed_ipc/cmake/ament_cmake_export_libraries-extras.cmake
+[27.896s] -- Installing: /home/ironton/ros2_ws/src/install/zed_ipc/share/zed_ipc/cmake/ament_cmake_export_dependencies-extras.cmake
+[27.897s] -- Installing: /home/ironton/ros2_ws/src/install/zed_ipc/share/zed_ipc/cmake/zed_ipcConfig.cmake
+[27.897s] -- Installing: /home/ironton/ros2_ws/src/install/zed_ipc/share/zed_ipc/cmake/zed_ipcConfig-version.cmake
+[27.897s] -- Installing: /home/ironton/ros2_ws/src/install/zed_ipc/share/zed_ipc/package.xml
+[27.905s] Invoked command in '/home/ironton/ros2_ws/src/build/zed_ipc' returned '0': AMENT_PREFIX_PATH=/home/ironton/ros2_ws/src/install/zed_multi_camera:/home/ironton/ros2_ws/src/install/zed_wrapper:/home/ironton/ros2_ws/src/install/zed_components:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/ironton/ros2_ws/src/install/zed_multi_camera:/home/ironton/ros2_ws/src/install/zed_wrapper:/home/ironton/ros2_ws/src/install/zed_components:/home/ironton/ros2_ws/install/zed_ros2:/home/ironton/ros2_ws/install/zed_robot_integration:/home/ironton/ros2_ws/install/zed_ipc:/home/ironton/ros2_ws/install/zed_multi_camera:/home/ironton/ros2_ws/install/zed_display_rviz2:/home/ironton/ros2_ws/install/zed_depth_to_laserscan:/home/ironton/ros2_ws/install/zed_wrapper:/home/ironton/ros2_ws/install/zed_tutorial_video:/home/ironton/ros2_ws/install/zed_tutorial_pos_tracking:/home/ironton/ros2_ws/install/zed_tutorial_depth:/home/ironton/ros2_ws/install/zed_topic_benchmark:/home/ironton/ros2_ws/install/zed_topic_benchmark_component:/home/ironton/ros2_ws/install/zed_topic_benchmark_interfaces:/home/ironton/ros2_ws/install/zed_rgb_convert:/home/ironton/ros2_ws/install/zed_aruco_localization:/home/ironton/ros2_ws/install/zed_components:/home/ironton/ros2_ws/install/rviz_plugin_zed_od:/opt/ros/humble LD_LIBRARY_PATH=/home/ironton/ros2_ws/src/install/zed_components/lib:${LD_LIBRARY_PATH} /usr/bin/cmake --install /home/ironton/ros2_ws/src/build/zed_ipc

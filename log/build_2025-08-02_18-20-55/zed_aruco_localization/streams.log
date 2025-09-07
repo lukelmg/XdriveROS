@@ -1,0 +1,98 @@
+[0.079s] Invoking command in '/home/ironton/ros2_ws/build/zed_aruco_localization': CMAKE_PREFIX_PATH=/home/ironton/ros2_ws/install/zed_components:/home/ironton/ros2_ws/install/zed_ros2:/home/ironton/ros2_ws/install/zed_wrapper:/opt/ros/humble /usr/bin/cmake /home/ironton/ros2_ws/src/zed-ros2-examples/examples/zed_aruco_localization -DCMAKE_BUILD_TYPE=Release -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/ironton/ros2_ws/install/zed_aruco_localization
+[4.212s] -- The C compiler identification is GNU 11.4.0
+[4.213s] -- The CXX compiler identification is GNU 11.4.0
+[4.214s] -- Detecting C compiler ABI info
+[4.216s] -- Detecting C compiler ABI info - done
+[4.217s] -- Check for working C compiler: /usr/bin/cc - skipped
+[4.217s] -- Detecting C compile features
+[4.217s] -- Detecting C compile features - done
+[4.217s] -- Detecting CXX compiler ABI info
+[4.217s] -- Detecting CXX compiler ABI info - done
+[4.217s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[4.217s] -- Detecting CXX compile features
+[4.217s] -- Detecting CXX compile features - done
+[4.217s] -- Found OpenCV: /usr (found suitable version "4.8.0", minimum required is "4") 
+[4.218s] -- Looking for sgemm_
+[4.218s] -- Looking for sgemm_ - not found
+[4.218s] -- Looking for pthread.h
+[4.218s] -- Looking for pthread.h - found
+[4.218s] -- Performing Test CMAKE_HAVE_LIBC_PTHREAD
+[4.218s] -- Performing Test CMAKE_HAVE_LIBC_PTHREAD - Success
+[4.218s] -- Found Threads: TRUE  
+[4.218s] -- Looking for sgemm_
+[4.218s] -- Looking for sgemm_ - found
+[4.219s] -- Found BLAS: /usr/lib/aarch64-linux-gnu/libopenblas.so  
+[4.219s] -- Found CUDA: /usr/local/cuda (found suitable version "12.6", minimum required is "12.6") 
+[4.219s] -- Found CUDA: /usr/local/cuda (found version "12.6") 
+[4.219s] -- Found ament_cmake_auto: 1.3.12 (/opt/ros/humble/share/ament_cmake_auto/cmake)
+[4.219s] -- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter 
+[4.264s] -- Override CMake install command with custom implementation using symlinks instead of copying resources
+[4.527s] -- Found rosidl_generator_c: 3.1.7 (/opt/ros/humble/share/rosidl_generator_c/cmake)
+[4.535s] -- Found rosidl_adapter: 3.1.7 (/opt/ros/humble/share/rosidl_adapter/cmake)
+[4.549s] -- Found rosidl_generator_cpp: 3.1.7 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)
+[4.570s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[4.598s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[4.759s] -- Found rmw_implementation_cmake: 6.1.2 (/opt/ros/humble/share/rmw_implementation_cmake/cmake)
+[4.768s] -- Found rmw_fastrtps_cpp: 6.2.8 (/opt/ros/humble/share/rmw_fastrtps_cpp/cmake)
+[5.173s] -- Found OpenSSL: /usr/lib/aarch64-linux-gnu/libcrypto.so (found version "3.0.2")  
+[5.265s] -- Found FastRTPS: /opt/ros/humble/include  
+[5.417s] -- Using RMW implementation 'rmw_fastrtps_cpp' as default
+[5.953s] -- Found eigen3_cmake_module: 0.1.1 (/opt/ros/humble/share/eigen3_cmake_module/cmake)
+[5.956s] -- Found Eigen3: TRUE (found version "3.4.0") 
+[5.956s] -- Ensuring Eigen3 include directory is part of orocos-kdl CMake target
+[6.359s] -- Found ament_lint_auto: 0.12.14 (/opt/ros/humble/share/ament_lint_auto/cmake)
+[6.407s] -- Added test 'copyright' to check source files copyright and LICENSE
+[6.412s] -- Added test 'cppcheck' to perform static code analysis on C / C++ code
+[6.412s] -- Configured cppcheck include dirs: /home/ironton/ros2_ws/src/zed-ros2-examples/examples/zed_aruco_localization/src/include;/home/ironton/ros2_ws/src/zed-ros2-examples/examples/zed_aruco_localization/src/component/include
+[6.412s] -- Configured cppcheck exclude dirs and/or files: 
+[6.415s] -- Added test 'cpplint' to check C / C++ code against the Google style
+[6.415s] -- Configured cpplint exclude dirs and/or files: 
+[6.416s] -- Added test 'flake8' to check Python code syntax and style conventions
+[6.417s] -- Added test 'lint_cmake' to check CMake code style
+[6.419s] -- Added test 'pep257' to check Python code against some of the docstring style conventions in PEP 257
+[6.421s] -- Added test 'uncrustify' to check C / C++ code style
+[6.421s] -- Configured uncrustify additional arguments: 
+[6.422s] -- Added test 'xmllint' to check XML markup files
+[6.438s] -- Added test 'clang_format' to check C / C++ code style
+[6.445s] -- Configuring done
+[6.517s] -- Generating done
+[6.554s] -- Build files have been written to: /home/ironton/ros2_ws/build/zed_aruco_localization
+[6.633s] Invoked command in '/home/ironton/ros2_ws/build/zed_aruco_localization' returned '0': CMAKE_PREFIX_PATH=/home/ironton/ros2_ws/install/zed_components:/home/ironton/ros2_ws/install/zed_ros2:/home/ironton/ros2_ws/install/zed_wrapper:/opt/ros/humble /usr/bin/cmake /home/ironton/ros2_ws/src/zed-ros2-examples/examples/zed_aruco_localization -DCMAKE_BUILD_TYPE=Release -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/ironton/ros2_ws/install/zed_aruco_localization
+[6.644s] Invoking command in '/home/ironton/ros2_ws/build/zed_aruco_localization': CMAKE_PREFIX_PATH=/home/ironton/ros2_ws/install/zed_components:/home/ironton/ros2_ws/install/zed_ros2:/home/ironton/ros2_ws/install/zed_wrapper:/opt/ros/humble /usr/bin/cmake --build /home/ironton/ros2_ws/build/zed_aruco_localization -- -j6 -l6
+[19.915s] [ 33%] [32mBuilding CXX object CMakeFiles/zed_aruco_localization_component.dir/src/component/src/zed_aruco_localization_component.cpp.o[0m
+[19.916s] [ 66%] [32mBuilding CXX object CMakeFiles/zed_aruco_localization_component.dir/src/component/src/aruco.cpp.o[0m
+[36.137s] [100%] [32m[1mLinking CXX shared library libzed_aruco_localization_component.so[0m
+[36.955s] [100%] Built target zed_aruco_localization_component
+[36.989s] Invoked command in '/home/ironton/ros2_ws/build/zed_aruco_localization' returned '0': CMAKE_PREFIX_PATH=/home/ironton/ros2_ws/install/zed_components:/home/ironton/ros2_ws/install/zed_ros2:/home/ironton/ros2_ws/install/zed_wrapper:/opt/ros/humble /usr/bin/cmake --build /home/ironton/ros2_ws/build/zed_aruco_localization -- -j6 -l6
+[36.992s] Invoking command in '/home/ironton/ros2_ws/build/zed_aruco_localization': CMAKE_PREFIX_PATH=/home/ironton/ros2_ws/install/zed_components:/home/ironton/ros2_ws/install/zed_ros2:/home/ironton/ros2_ws/install/zed_wrapper:/opt/ros/humble /usr/bin/cmake --install /home/ironton/ros2_ws/build/zed_aruco_localization
+[37.014s] -- Install configuration: "Release"
+[37.015s] -- Execute custom install script
+[37.016s] -- Symlinking: /home/ironton/ros2_ws/install/zed_aruco_localization/lib/libzed_aruco_localization_component.so
+[37.036s] -- Symlinking: /home/ironton/ros2_ws/install/zed_aruco_localization/include/zed_aruco_localization//aruco_loc_visibility_control.hpp
+[37.057s] -- Symlinking: /home/ironton/ros2_ws/install/zed_aruco_localization/include/zed_aruco_localization//aruco.hpp
+[37.075s] -- Symlinking: /home/ironton/ros2_ws/install/zed_aruco_localization/include/zed_aruco_localization//zed_aruco_localization_component.hpp
+[37.093s] -- Symlinking: /home/ironton/ros2_ws/install/zed_aruco_localization/share/zed_aruco_localization/launch/zed_aruco_loc.launch.py
+[37.111s] -- Symlinking: /home/ironton/ros2_ws/install/zed_aruco_localization/share/zed_aruco_localization/config/aruco_loc.yaml
+[37.130s] -- Symlinking: /home/ironton/ros2_ws/install/zed_aruco_localization/share/zed_aruco_localization/rviz2/aruco.rviz
+[37.148s] -- Symlinking: /home/ironton/ros2_ws/install/zed_aruco_localization/share/zed_aruco_localization/environment/library_path.sh
+[37.169s] -- Symlinking: /home/ironton/ros2_ws/install/zed_aruco_localization/share/zed_aruco_localization/environment/library_path.dsv
+[37.190s] -- Symlinking: /home/ironton/ros2_ws/install/zed_aruco_localization/share/ament_index/resource_index/package_run_dependencies/zed_aruco_localization
+[37.212s] -- Symlinking: /home/ironton/ros2_ws/install/zed_aruco_localization/share/ament_index/resource_index/parent_prefix_path/zed_aruco_localization
+[37.231s] -- Symlinking: /home/ironton/ros2_ws/install/zed_aruco_localization/share/zed_aruco_localization/environment/ament_prefix_path.sh
+[37.254s] -- Symlinking: /home/ironton/ros2_ws/install/zed_aruco_localization/share/zed_aruco_localization/environment/ament_prefix_path.dsv
+[37.278s] -- Symlinking: /home/ironton/ros2_ws/install/zed_aruco_localization/share/zed_aruco_localization/environment/path.sh
+[37.300s] -- Symlinking: /home/ironton/ros2_ws/install/zed_aruco_localization/share/zed_aruco_localization/environment/path.dsv
+[37.319s] -- Symlinking: /home/ironton/ros2_ws/install/zed_aruco_localization/share/zed_aruco_localization/local_setup.bash
+[37.338s] -- Symlinking: /home/ironton/ros2_ws/install/zed_aruco_localization/share/zed_aruco_localization/local_setup.sh
+[37.357s] -- Symlinking: /home/ironton/ros2_ws/install/zed_aruco_localization/share/zed_aruco_localization/local_setup.zsh
+[37.377s] -- Symlinking: /home/ironton/ros2_ws/install/zed_aruco_localization/share/zed_aruco_localization/local_setup.dsv
+[37.397s] -- Symlinking: /home/ironton/ros2_ws/install/zed_aruco_localization/share/zed_aruco_localization/package.dsv
+[37.417s] -- Symlinking: /home/ironton/ros2_ws/install/zed_aruco_localization/share/ament_index/resource_index/packages/zed_aruco_localization
+[37.438s] -- Symlinking: /home/ironton/ros2_ws/install/zed_aruco_localization/share/ament_index/resource_index/rclcpp_components/zed_aruco_localization
+[37.458s] -- Symlinking: /home/ironton/ros2_ws/install/zed_aruco_localization/share/zed_aruco_localization/cmake/ament_cmake_export_include_directories-extras.cmake
+[37.478s] -- Symlinking: /home/ironton/ros2_ws/install/zed_aruco_localization/share/zed_aruco_localization/cmake/ament_cmake_export_libraries-extras.cmake
+[37.497s] -- Symlinking: /home/ironton/ros2_ws/install/zed_aruco_localization/share/zed_aruco_localization/cmake/ament_cmake_export_dependencies-extras.cmake
+[37.515s] -- Symlinking: /home/ironton/ros2_ws/install/zed_aruco_localization/share/zed_aruco_localization/cmake/zed_aruco_localizationConfig.cmake
+[37.534s] -- Symlinking: /home/ironton/ros2_ws/install/zed_aruco_localization/share/zed_aruco_localization/cmake/zed_aruco_localizationConfig-version.cmake
+[37.553s] -- Symlinking: /home/ironton/ros2_ws/install/zed_aruco_localization/share/zed_aruco_localization/package.xml
+[37.639s] Invoked command in '/home/ironton/ros2_ws/build/zed_aruco_localization' returned '0': CMAKE_PREFIX_PATH=/home/ironton/ros2_ws/install/zed_components:/home/ironton/ros2_ws/install/zed_ros2:/home/ironton/ros2_ws/install/zed_wrapper:/opt/ros/humble /usr/bin/cmake --install /home/ironton/ros2_ws/build/zed_aruco_localization

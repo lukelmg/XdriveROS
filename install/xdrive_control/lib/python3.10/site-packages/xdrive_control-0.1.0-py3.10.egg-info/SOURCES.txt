@@ -1,0 +1,15 @@
+package.xml
+setup.cfg
+setup.py
+../../build/xdrive_control/xdrive_control.egg-info/PKG-INFO
+../../build/xdrive_control/xdrive_control.egg-info/SOURCES.txt
+../../build/xdrive_control/xdrive_control.egg-info/dependency_links.txt
+../../build/xdrive_control/xdrive_control.egg-info/entry_points.txt
+../../build/xdrive_control/xdrive_control.egg-info/requires.txt
+../../build/xdrive_control/xdrive_control.egg-info/top_level.txt
+../../build/xdrive_control/xdrive_control.egg-info/zip-safe
+launch/xdrive_node.launch.py
+resource/xdrive_control
+xdrive_control/__init__.py
+xdrive_control/drivebase.py
+xdrive_control/xdrive_node.py

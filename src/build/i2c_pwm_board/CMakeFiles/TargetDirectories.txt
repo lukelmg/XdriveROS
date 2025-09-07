@@ -1,0 +1,10 @@
+/home/ironton/ros2_ws/src/build/i2c_pwm_board/CMakeFiles/uninstall.dir
+/home/ironton/ros2_ws/src/build/i2c_pwm_board/CMakeFiles/i2c_pwm_board_uninstall.dir
+/home/ironton/ros2_ws/src/build/i2c_pwm_board/CMakeFiles/node.dir
+/home/ironton/ros2_ws/src/build/i2c_pwm_board/CMakeFiles/test.dir
+/home/ironton/ros2_ws/src/build/i2c_pwm_board/CMakeFiles/edit_cache.dir
+/home/ironton/ros2_ws/src/build/i2c_pwm_board/CMakeFiles/rebuild_cache.dir
+/home/ironton/ros2_ws/src/build/i2c_pwm_board/CMakeFiles/list_install_components.dir
+/home/ironton/ros2_ws/src/build/i2c_pwm_board/CMakeFiles/install.dir
+/home/ironton/ros2_ws/src/build/i2c_pwm_board/CMakeFiles/install/local.dir
+/home/ironton/ros2_ws/src/build/i2c_pwm_board/CMakeFiles/install/strip.dir

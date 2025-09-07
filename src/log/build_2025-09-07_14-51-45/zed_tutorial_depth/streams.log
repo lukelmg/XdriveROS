@@ -1,0 +1,1 @@
+[0.263s] Invoking command in '/home/ironton/ros2_ws/src/build/zed_tutorial_depth': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble:/home/ironton/ros2_ws/install/xdrive_control /usr/bin/cmake --build /home/ironton/ros2_ws/src/build/zed_tutorial_depth -- -j6 -l6

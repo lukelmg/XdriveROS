@@ -1,0 +1,1 @@
+Invoking command in '/home/ironton/ros2_ws/src/build/zed_components': /usr/bin/cmake /home/ironton/ros2_ws/src/zed-ros2-wrapper/zed_components -DCMAKE_INSTALL_PREFIX=/home/ironton/ros2_ws/src/install/zed_components

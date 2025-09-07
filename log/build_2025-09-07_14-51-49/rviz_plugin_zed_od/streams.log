@@ -1,0 +1,91 @@
+[0.075s] Invoking command in '/home/ironton/ros2_ws/build/rviz_plugin_zed_od': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble:/home/ironton/ros2_ws/install/xdrive_control /usr/bin/cmake /home/ironton/ros2_ws/src/zed-ros2-examples/rviz-plugin-zed-od -DCMAKE_INSTALL_PREFIX=/home/ironton/ros2_ws/install/rviz_plugin_zed_od
+[0.619s] -- Found ament_cmake_auto: 1.3.12 (/opt/ros/humble/share/ament_cmake_auto/cmake)
+[0.620s] -- Override CMake install command with custom implementation using symlinks instead of copying resources
+[0.674s] -- Setting OGRE_DIR to: '/opt/ros/humble/share/rviz_ogre_vendor/cmake/../../../opt/rviz_ogre_vendor/lib/OGRE/cmake'
+[0.679s] -- Found OGRE
+[0.679s] --   static     : OFF
+[0.679s] --   components : HLMS;MeshLodGenerator;Overlay;Paging;Property;RTShaderSystem;Terrain;Volume
+[0.679s] --   plugins    : Plugin_BSPSceneManager;Plugin_OctreeSceneManager;Plugin_PCZSceneManager;Plugin_ParticleFX;RenderSystem_GL;RenderSystem_GL3Plus;Codec_STBI
+[0.679s] --   media      : /opt/ros/humble/opt/rviz_ogre_vendor/share/OGRE/Media
+[0.680s] -- OGRE_LIBRARIES: OgreHLMS;OgreMeshLodGenerator;OgreOverlay;OgrePaging;OgreProperty;OgreRTShaderSystem;OgreTerrain;OgreVolume;OgreMain
+[0.680s] -- OGRE_LIBRARY_DIRS: /opt/ros/humble/opt/rviz_ogre_vendor/lib
+[0.680s] -- OGRE_PLUGINS: Plugin_BSPSceneManager;Plugin_OctreeSceneManager;Plugin_PCZSceneManager;Plugin_ParticleFX;RenderSystem_GL;RenderSystem_GL3Plus;Codec_STBI
+[0.680s] -- OGRE_PLUGIN_DIR: /opt/ros/humble/opt/rviz_ogre_vendor/lib/OGRE
+[0.680s] -- rviz_ogre_vendor::OgreOverlay for IMPORTED_LOCATION_RELEASE: /opt/ros/humble/opt/rviz_ogre_vendor/lib/libOgreOverlay.so
+[0.680s] -- rviz_ogre_vendor::OgreOverlay for IMPORTED_LOCATION_DEBUG: /opt/ros/humble/opt/rviz_ogre_vendor/lib/libOgreOverlay.so
+[0.681s] -- rviz_ogre_vendor::OgreMain for IMPORTED_LOCATION_RELEASE: /opt/ros/humble/opt/rviz_ogre_vendor/lib/libOgreMain.so
+[0.681s] -- rviz_ogre_vendor::OgreMain for IMPORTED_LOCATION_DEBUG: /opt/ros/humble/opt/rviz_ogre_vendor/lib/libOgreMain.so
+[0.862s] -- Found rosidl_generator_c: 3.1.7 (/opt/ros/humble/share/rosidl_generator_c/cmake)
+[0.866s] -- Found rosidl_adapter: 3.1.7 (/opt/ros/humble/share/rosidl_adapter/cmake)
+[0.877s] -- Found rosidl_generator_cpp: 3.1.7 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)
+[0.895s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[0.919s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[1.078s] -- Found rviz_common: 11.2.19 (/opt/ros/humble/share/rviz_common/cmake)
+[1.195s] -- Setting assimp_DIR to: '/opt/ros/humble/share/rviz_assimp_vendor/cmake/../../../opt/rviz_assimp_vendor/lib/cmake/assimp-4.1'
+[1.307s] -- library: /usr/lib/aarch64-linux-gnu/libcurl.so
+[1.430s] -- Found rmw_implementation_cmake: 6.1.2 (/opt/ros/humble/share/rmw_implementation_cmake/cmake)
+[1.435s] -- Found rmw_fastrtps_cpp: 6.2.8 (/opt/ros/humble/share/rmw_fastrtps_cpp/cmake)
+[1.474s] -- Found TinyXML2 via Config file: TinyXML2_DIR-NOTFOUND
+[1.493s] -- Found TinyXML2 via Config file: TinyXML2_DIR-NOTFOUND
+[1.518s] -- Found TinyXML2 via Config file: TinyXML2_DIR-NOTFOUND
+[1.534s] -- Found TinyXML2 via Config file: TinyXML2_DIR-NOTFOUND
+[1.556s] -- Using RMW implementation 'rmw_fastrtps_cpp' as default
+[1.699s] -- Ensuring Eigen3 include directory is part of orocos-kdl CMake target
+[1.997s] -- Found ament_lint_auto: 0.12.14 (/opt/ros/humble/share/ament_lint_auto/cmake)
+[2.037s] -- Added test 'copyright' to check source files copyright and LICENSE
+[2.039s] -- Added test 'cppcheck' to perform static code analysis on C / C++ code
+[2.040s] -- Configured cppcheck include dirs: /home/ironton/ros2_ws/src/zed-ros2-examples/rviz-plugin-zed-od/src/include;/home/ironton/ros2_ws/src/zed-ros2-examples/rviz-plugin-zed-od/src/plugin/include;$<BUILD_INTERFACE:/home/ironton/ros2_ws/src/zed-ros2-examples/rviz-plugin-zed-od/include>
+[2.040s] -- Configured cppcheck exclude dirs and/or files: 
+[2.042s] -- Added test 'cpplint' to check C / C++ code against the Google style
+[2.042s] -- Configured cpplint exclude dirs and/or files: 
+[2.043s] -- Added test 'lint_cmake' to check CMake code style
+[2.046s] -- Added test 'uncrustify' to check C / C++ code style
+[2.046s] -- Configured uncrustify additional arguments: 
+[2.046s] -- Added test 'xmllint' to check XML markup files
+[2.048s] -- Added test 'clang_format' to check C / C++ code style
+[2.126s] -- Configuring done
+[2.453s] -- Generating done
+[2.473s] -- Build files have been written to: /home/ironton/ros2_ws/build/rviz_plugin_zed_od
+[2.508s] Invoked command in '/home/ironton/ros2_ws/build/rviz_plugin_zed_od' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble:/home/ironton/ros2_ws/install/xdrive_control /usr/bin/cmake /home/ironton/ros2_ws/src/zed-ros2-examples/rviz-plugin-zed-od -DCMAKE_INSTALL_PREFIX=/home/ironton/ros2_ws/install/rviz_plugin_zed_od
+[2.513s] Invoking command in '/home/ironton/ros2_ws/build/rviz_plugin_zed_od': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble:/home/ironton/ros2_ws/install/xdrive_control /usr/bin/cmake --build /home/ironton/ros2_ws/build/rviz_plugin_zed_od -- -j6 -l6
+[2.685s] [ 20%] [34m[1mAutomatic MOC and UIC for target rviz_plugin_zed_od[0m
+[2.824s] [ 20%] Built target rviz_plugin_zed_od_autogen
+[2.864s] [35m[1mConsolidate compiler generated dependencies of target rviz_plugin_zed_od[0m
+[2.920s] [ 40%] [32m[1mLinking CXX shared library librviz_plugin_zed_od.so[0m
+[5.915s] [100%] Built target rviz_plugin_zed_od
+[5.941s] Invoked command in '/home/ironton/ros2_ws/build/rviz_plugin_zed_od' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble:/home/ironton/ros2_ws/install/xdrive_control /usr/bin/cmake --build /home/ironton/ros2_ws/build/rviz_plugin_zed_od -- -j6 -l6
+[5.947s] Invoking command in '/home/ironton/ros2_ws/build/rviz_plugin_zed_od': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble:/home/ironton/ros2_ws/install/xdrive_control /usr/bin/cmake --install /home/ironton/ros2_ws/build/rviz_plugin_zed_od
+[5.963s] -- Install configuration: "Release"
+[5.964s] -- Execute custom install script
+[5.971s] -- Up-to-date symlink: /home/ironton/ros2_ws/install/rviz_plugin_zed_od/share/rviz_plugin_zed_od//plugins_description.xml
+[5.972s] -- Up-to-date symlink: /home/ironton/ros2_ws/install/rviz_plugin_zed_od/share/rviz_plugin_zed_od/environment/library_path.sh
+[5.972s] -- Up-to-date symlink: /home/ironton/ros2_ws/install/rviz_plugin_zed_od/share/rviz_plugin_zed_od/environment/library_path.dsv
+[5.978s] -- Up-to-date symlink: /home/ironton/ros2_ws/install/rviz_plugin_zed_od/include/rviz_plugin_zed_od//visibility_control.hpp
+[5.979s] -- Up-to-date symlink: /home/ironton/ros2_ws/install/rviz_plugin_zed_od/include/rviz_plugin_zed_od//zed_body_parts.hpp
+[5.982s] -- Up-to-date symlink: /home/ironton/ros2_ws/install/rviz_plugin_zed_od/include/rviz_plugin_zed_od//zed_od_display.hpp
+[5.993s] -- Up-to-date symlink: /home/ironton/ros2_ws/install/rviz_plugin_zed_od/include/rviz_plugin_zed_od//zed_od_info.hpp
+[5.996s] -- Up-to-date symlink: /home/ironton/ros2_ws/install/rviz_plugin_zed_od/share/rviz_plugin_zed_od/icons/ZedObjDet.png
+[5.997s] -- Up-to-date symlink: /home/ironton/ros2_ws/install/rviz_plugin_zed_od/share/ament_index/resource_index/package_run_dependencies/rviz_plugin_zed_od
+[5.998s] -- Up-to-date symlink: /home/ironton/ros2_ws/install/rviz_plugin_zed_od/share/ament_index/resource_index/parent_prefix_path/rviz_plugin_zed_od
+[5.998s] -- Up-to-date symlink: /home/ironton/ros2_ws/install/rviz_plugin_zed_od/share/rviz_plugin_zed_od/environment/ament_prefix_path.sh
+[5.998s] -- Up-to-date symlink: /home/ironton/ros2_ws/install/rviz_plugin_zed_od/share/rviz_plugin_zed_od/environment/ament_prefix_path.dsv
+[5.999s] -- Up-to-date symlink: /home/ironton/ros2_ws/install/rviz_plugin_zed_od/share/rviz_plugin_zed_od/environment/path.sh
+[5.999s] -- Up-to-date symlink: /home/ironton/ros2_ws/install/rviz_plugin_zed_od/share/rviz_plugin_zed_od/environment/path.dsv
+[6.000s] -- Up-to-date symlink: /home/ironton/ros2_ws/install/rviz_plugin_zed_od/share/rviz_plugin_zed_od/local_setup.bash
+[6.000s] -- Up-to-date symlink: /home/ironton/ros2_ws/install/rviz_plugin_zed_od/share/rviz_plugin_zed_od/local_setup.sh
+[6.001s] -- Up-to-date symlink: /home/ironton/ros2_ws/install/rviz_plugin_zed_od/share/rviz_plugin_zed_od/local_setup.zsh
+[6.001s] -- Up-to-date symlink: /home/ironton/ros2_ws/install/rviz_plugin_zed_od/share/rviz_plugin_zed_od/local_setup.dsv
+[6.002s] -- Symlinking: /home/ironton/ros2_ws/install/rviz_plugin_zed_od/share/rviz_plugin_zed_od/package.dsv
+[6.020s] -- Up-to-date symlink: /home/ironton/ros2_ws/install/rviz_plugin_zed_od/share/ament_index/resource_index/packages/rviz_plugin_zed_od
+[6.028s] -- Up-to-date symlink: /home/ironton/ros2_ws/install/rviz_plugin_zed_od/share/ament_index/resource_index/rviz_common__pluginlib__plugin/rviz_plugin_zed_od
+[6.029s] -- Up-to-date symlink: /home/ironton/ros2_ws/install/rviz_plugin_zed_od/share/rviz_plugin_zed_od/cmake/ament_cmake_export_include_directories-extras.cmake
+[6.029s] -- Up-to-date symlink: /home/ironton/ros2_ws/install/rviz_plugin_zed_od/share/rviz_plugin_zed_od/cmake/ament_cmake_export_targets-extras.cmake
+[6.030s] -- Up-to-date symlink: /home/ironton/ros2_ws/install/rviz_plugin_zed_od/share/rviz_plugin_zed_od/cmake/ament_cmake_export_dependencies-extras.cmake
+[6.031s] -- Up-to-date symlink: /home/ironton/ros2_ws/install/rviz_plugin_zed_od/share/rviz_plugin_zed_od/cmake/rviz_plugin_zed_odConfig.cmake
+[6.031s] -- Up-to-date symlink: /home/ironton/ros2_ws/install/rviz_plugin_zed_od/share/rviz_plugin_zed_od/cmake/rviz_plugin_zed_odConfig-version.cmake
+[6.032s] -- Up-to-date symlink: /home/ironton/ros2_ws/install/rviz_plugin_zed_od/share/rviz_plugin_zed_od/package.xml
+[6.035s] -- Installing: /home/ironton/ros2_ws/install/rviz_plugin_zed_od/lib/librviz_plugin_zed_od.so
+[6.039s] -- Set runtime path of "/home/ironton/ros2_ws/install/rviz_plugin_zed_od/lib/librviz_plugin_zed_od.so" to ""
+[6.039s] -- Up-to-date: /home/ironton/ros2_ws/install/rviz_plugin_zed_od/share/rviz_plugin_zed_od/cmake/rviz_plugin_zed_odExport.cmake
+[6.040s] -- Up-to-date: /home/ironton/ros2_ws/install/rviz_plugin_zed_od/share/rviz_plugin_zed_od/cmake/rviz_plugin_zed_odExport-release.cmake
+[6.046s] Invoked command in '/home/ironton/ros2_ws/build/rviz_plugin_zed_od' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble:/home/ironton/ros2_ws/install/xdrive_control /usr/bin/cmake --install /home/ironton/ros2_ws/build/rviz_plugin_zed_od

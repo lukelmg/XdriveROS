@@ -1,0 +1,2 @@
+Invoking command in '/home/ironton/ros2_ws/src/build/zed_tutorial_pos_tracking': /usr/bin/cmake /home/ironton/ros2_ws/src/zed-ros2-examples/tutorials/zed_pose_tutorial -DCMAKE_INSTALL_PREFIX=/home/ironton/ros2_ws/src/install/zed_tutorial_pos_tracking
+Invoked command in '/home/ironton/ros2_ws/src/build/zed_tutorial_pos_tracking' returned '1': /usr/bin/cmake /home/ironton/ros2_ws/src/zed-ros2-examples/tutorials/zed_pose_tutorial -DCMAKE_INSTALL_PREFIX=/home/ironton/ros2_ws/src/install/zed_tutorial_pos_tracking

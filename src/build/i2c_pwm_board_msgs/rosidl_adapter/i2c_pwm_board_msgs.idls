@@ -1,0 +1,10 @@
+/home/ironton/ros2_ws/src/build/i2c_pwm_board_msgs/rosidl_adapter/i2c_pwm_board_msgs:msg/Position.idl
+/home/ironton/ros2_ws/src/build/i2c_pwm_board_msgs/rosidl_adapter/i2c_pwm_board_msgs:msg/PositionArray.idl
+/home/ironton/ros2_ws/src/build/i2c_pwm_board_msgs/rosidl_adapter/i2c_pwm_board_msgs:msg/Servo.idl
+/home/ironton/ros2_ws/src/build/i2c_pwm_board_msgs/rosidl_adapter/i2c_pwm_board_msgs:msg/ServoArray.idl
+/home/ironton/ros2_ws/src/build/i2c_pwm_board_msgs/rosidl_adapter/i2c_pwm_board_msgs:msg/ServoConfig.idl
+/home/ironton/ros2_ws/src/build/i2c_pwm_board_msgs/rosidl_adapter/i2c_pwm_board_msgs:msg/ServoConfigArray.idl
+/home/ironton/ros2_ws/src/build/i2c_pwm_board_msgs/rosidl_adapter/i2c_pwm_board_msgs:srv/DriveMode.idl
+/home/ironton/ros2_ws/src/build/i2c_pwm_board_msgs/rosidl_adapter/i2c_pwm_board_msgs:srv/IntValue.idl
+/home/ironton/ros2_ws/src/build/i2c_pwm_board_msgs/rosidl_adapter/i2c_pwm_board_msgs:srv/ServosConfig.idl
+/home/ironton/ros2_ws/src/build/i2c_pwm_board_msgs/rosidl_adapter/i2c_pwm_board_msgs:srv/StopServos.idl

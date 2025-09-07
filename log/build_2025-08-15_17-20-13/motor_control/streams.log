@@ -1,0 +1,26 @@
+[0.082s] Invoking command in '/home/ironton/ros2_ws/build/motor_control': /usr/bin/cmake --build /home/ironton/ros2_ws/build/motor_control -- -j6 -l6
+[0.372s] [35m[1mConsolidate compiler generated dependencies of target i2c_scanner[0m
+[0.465s] [ 50%] [32mBuilding CXX object CMakeFiles/i2c_scanner.dir/src/i2c_scanner_node.cpp.o[0m
+[7.494s] [100%] [32m[1mLinking CXX executable i2c_scanner[0m
+[8.034s] [100%] Built target i2c_scanner
+[8.065s] Invoked command in '/home/ironton/ros2_ws/build/motor_control' returned '0': /usr/bin/cmake --build /home/ironton/ros2_ws/build/motor_control -- -j6 -l6
+[8.110s] Invoking command in '/home/ironton/ros2_ws/build/motor_control': /usr/bin/cmake --install /home/ironton/ros2_ws/build/motor_control
+[8.145s] -- Install configuration: ""
+[8.148s] -- Installing: /home/ironton/ros2_ws/install/motor_control/lib/motor_control/i2c_scanner
+[8.151s] -- Set runtime path of "/home/ironton/ros2_ws/install/motor_control/lib/motor_control/i2c_scanner" to ""
+[8.151s] -- Up-to-date: /home/ironton/ros2_ws/install/motor_control/share/ament_index/resource_index/package_run_dependencies/motor_control
+[8.152s] -- Up-to-date: /home/ironton/ros2_ws/install/motor_control/share/ament_index/resource_index/parent_prefix_path/motor_control
+[8.152s] -- Up-to-date: /home/ironton/ros2_ws/install/motor_control/share/motor_control/environment/ament_prefix_path.sh
+[8.153s] -- Up-to-date: /home/ironton/ros2_ws/install/motor_control/share/motor_control/environment/ament_prefix_path.dsv
+[8.153s] -- Up-to-date: /home/ironton/ros2_ws/install/motor_control/share/motor_control/environment/path.sh
+[8.153s] -- Up-to-date: /home/ironton/ros2_ws/install/motor_control/share/motor_control/environment/path.dsv
+[8.154s] -- Up-to-date: /home/ironton/ros2_ws/install/motor_control/share/motor_control/local_setup.bash
+[8.154s] -- Up-to-date: /home/ironton/ros2_ws/install/motor_control/share/motor_control/local_setup.sh
+[8.154s] -- Up-to-date: /home/ironton/ros2_ws/install/motor_control/share/motor_control/local_setup.zsh
+[8.154s] -- Up-to-date: /home/ironton/ros2_ws/install/motor_control/share/motor_control/local_setup.dsv
+[8.155s] -- Installing: /home/ironton/ros2_ws/install/motor_control/share/motor_control/package.dsv
+[8.155s] -- Up-to-date: /home/ironton/ros2_ws/install/motor_control/share/ament_index/resource_index/packages/motor_control
+[8.155s] -- Up-to-date: /home/ironton/ros2_ws/install/motor_control/share/motor_control/cmake/motor_controlConfig.cmake
+[8.156s] -- Up-to-date: /home/ironton/ros2_ws/install/motor_control/share/motor_control/cmake/motor_controlConfig-version.cmake
+[8.156s] -- Up-to-date: /home/ironton/ros2_ws/install/motor_control/share/motor_control/package.xml
+[8.162s] Invoked command in '/home/ironton/ros2_ws/build/motor_control' returned '0': /usr/bin/cmake --install /home/ironton/ros2_ws/build/motor_control

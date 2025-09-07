@@ -1,0 +1,97 @@
+[0.172s] Invoking command in '/home/ironton/ros2_ws/build/zed_rgb_convert': CMAKE_PREFIX_PATH=/home/ironton/ros2_ws/install/zed_components:/home/ironton/ros2_ws/install/zed_ros2:/home/ironton/ros2_ws/install/zed_wrapper:/opt/ros/humble /usr/bin/cmake /home/ironton/ros2_ws/src/zed-ros2-examples/tutorials/zed_rgb_convert -DCMAKE_BUILD_TYPE=Release -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/ironton/ros2_ws/install/zed_rgb_convert
+[1.183s] -- The C compiler identification is GNU 11.4.0
+[1.510s] -- The CXX compiler identification is GNU 11.4.0
+[1.568s] -- Detecting C compiler ABI info
+[2.004s] -- Detecting C compiler ABI info - done
+[2.028s] -- Check for working C compiler: /usr/bin/cc - skipped
+[2.028s] -- Detecting C compile features
+[2.028s] -- Detecting C compile features - done
+[2.034s] -- Detecting CXX compiler ABI info
+[2.497s] -- Detecting CXX compiler ABI info - done
+[2.522s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[2.522s] -- Detecting CXX compile features
+[2.523s] -- Detecting CXX compile features - done
+[2.585s] -- Found OpenCV: /usr (found version "4.8.0") 
+[2.611s] -- Looking for sgemm_
+[2.935s] -- Looking for sgemm_ - not found
+[2.953s] -- Looking for pthread.h
+[3.409s] -- Looking for pthread.h - found
+[3.412s] -- Performing Test CMAKE_HAVE_LIBC_PTHREAD
+[3.773s] -- Performing Test CMAKE_HAVE_LIBC_PTHREAD - Success
+[3.775s] -- Found Threads: TRUE  
+[3.888s] -- Looking for sgemm_
+[4.410s] -- Looking for sgemm_ - found
+[4.412s] -- Found BLAS: /usr/lib/aarch64-linux-gnu/libopenblas.so  
+[4.690s] -- Found CUDA: /usr/local/cuda (found suitable version "12.6", minimum required is "12.6") 
+[4.883s] -- Found CUDA: /usr/local/cuda (found version "12.6") 
+[4.886s] -- Found ament_cmake_auto: 1.3.12 (/opt/ros/humble/share/ament_cmake_auto/cmake)
+[5.519s] -- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter 
+[5.727s] -- Override CMake install command with custom implementation using symlinks instead of copying resources
+[6.159s] -- Found rosidl_generator_c: 3.1.7 (/opt/ros/humble/share/rosidl_generator_c/cmake)
+[6.168s] -- Found rosidl_adapter: 3.1.7 (/opt/ros/humble/share/rosidl_adapter/cmake)
+[6.204s] -- Found rosidl_generator_cpp: 3.1.7 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)
+[6.229s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[6.259s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[6.343s] -- Found rmw_implementation_cmake: 6.1.2 (/opt/ros/humble/share/rmw_implementation_cmake/cmake)
+[6.348s] -- Found rmw_fastrtps_cpp: 6.2.8 (/opt/ros/humble/share/rmw_fastrtps_cpp/cmake)
+[6.735s] -- Found OpenSSL: /usr/lib/aarch64-linux-gnu/libcrypto.so (found version "3.0.2")  
+[6.810s] -- Found FastRTPS: /opt/ros/humble/include  
+[6.896s] -- Using RMW implementation 'rmw_fastrtps_cpp' as default
+[8.350s] -- Found eigen3_cmake_module: 0.1.1 (/opt/ros/humble/share/eigen3_cmake_module/cmake)
+[8.358s] -- Found Eigen3: TRUE (found version "3.4.0") 
+[8.359s] -- Ensuring Eigen3 include directory is part of orocos-kdl CMake target
+[9.367s] -- Found ament_lint_auto: 0.12.14 (/opt/ros/humble/share/ament_lint_auto/cmake)
+[9.564s] -- Added test 'copyright' to check source files copyright and LICENSE
+[9.568s] -- Added test 'cppcheck' to perform static code analysis on C / C++ code
+[9.573s] -- Configured cppcheck include dirs: /home/ironton/ros2_ws/src/zed-ros2-examples/tutorials/zed_rgb_convert/src/include;/home/ironton/ros2_ws/src/zed-ros2-examples/tutorials/zed_rgb_convert/src/component/include
+[9.573s] -- Configured cppcheck exclude dirs and/or files: 
+[9.575s] -- Added test 'cpplint' to check C / C++ code against the Google style
+[9.576s] -- Configured cpplint exclude dirs and/or files: 
+[9.577s] -- Added test 'flake8' to check Python code syntax and style conventions
+[9.578s] -- Added test 'lint_cmake' to check CMake code style
+[9.579s] -- Added test 'pep257' to check Python code against some of the docstring style conventions in PEP 257
+[9.581s] -- Added test 'uncrustify' to check C / C++ code style
+[9.582s] -- Configured uncrustify additional arguments: 
+[9.583s] -- Added test 'xmllint' to check XML markup files
+[9.585s] -- Added test 'clang_format' to check C / C++ code style
+[9.606s] -- Configuring done
+[10.032s] -- Generating done
+[10.052s] -- Build files have been written to: /home/ironton/ros2_ws/build/zed_rgb_convert
+[10.096s] Invoked command in '/home/ironton/ros2_ws/build/zed_rgb_convert' returned '0': CMAKE_PREFIX_PATH=/home/ironton/ros2_ws/install/zed_components:/home/ironton/ros2_ws/install/zed_ros2:/home/ironton/ros2_ws/install/zed_wrapper:/opt/ros/humble /usr/bin/cmake /home/ironton/ros2_ws/src/zed-ros2-examples/tutorials/zed_rgb_convert -DCMAKE_BUILD_TYPE=Release -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/ironton/ros2_ws/install/zed_rgb_convert
+[10.105s] Invoking command in '/home/ironton/ros2_ws/build/zed_rgb_convert': CMAKE_PREFIX_PATH=/home/ironton/ros2_ws/install/zed_components:/home/ironton/ros2_ws/install/zed_ros2:/home/ironton/ros2_ws/install/zed_wrapper:/opt/ros/humble /usr/bin/cmake --build /home/ironton/ros2_ws/build/zed_rgb_convert -- -j6 -l6
+[10.267s] [ 25%] [32mBuilding CXX object CMakeFiles/zed_rgb_convert_component.dir/src/component/src/zed_rgb_convert_component.cpp.o[0m
+[24.132s] [ 50%] [32m[1mLinking CXX shared library libzed_rgb_convert_component.so[0m
+[24.382s] [ 50%] Built target zed_rgb_convert_component
+[24.426s] [ 75%] [32mBuilding CXX object CMakeFiles/zed_rgb_convert.dir/src/container/zed_rgb_convert.cpp.o[0m
+[37.843s] [100%] [32m[1mLinking CXX executable zed_rgb_convert[0m
+[38.926s] [100%] Built target zed_rgb_convert
+[38.961s] Invoked command in '/home/ironton/ros2_ws/build/zed_rgb_convert' returned '0': CMAKE_PREFIX_PATH=/home/ironton/ros2_ws/install/zed_components:/home/ironton/ros2_ws/install/zed_ros2:/home/ironton/ros2_ws/install/zed_wrapper:/opt/ros/humble /usr/bin/cmake --build /home/ironton/ros2_ws/build/zed_rgb_convert -- -j6 -l6
+[38.967s] Invoking command in '/home/ironton/ros2_ws/build/zed_rgb_convert': CMAKE_PREFIX_PATH=/home/ironton/ros2_ws/install/zed_components:/home/ironton/ros2_ws/install/zed_ros2:/home/ironton/ros2_ws/install/zed_wrapper:/opt/ros/humble /usr/bin/cmake --install /home/ironton/ros2_ws/build/zed_rgb_convert
+[38.988s] -- Install configuration: "Release"
+[38.989s] -- Execute custom install script
+[38.990s] -- Symlinking: /home/ironton/ros2_ws/install/zed_rgb_convert/lib/zed_rgb_convert/zed_rgb_convert
+[39.013s] -- Symlinking: /home/ironton/ros2_ws/install/zed_rgb_convert/lib/libzed_rgb_convert_component.so
+[39.037s] -- Symlinking: /home/ironton/ros2_ws/install/zed_rgb_convert/include/zed_rgb_convert//cvt_visibility_control.hpp
+[39.062s] -- Symlinking: /home/ironton/ros2_ws/install/zed_rgb_convert/share/zed_rgb_convert/launch/zed_rgb_convert.launch.py
+[39.087s] -- Symlinking: /home/ironton/ros2_ws/install/zed_rgb_convert/share/zed_rgb_convert/environment/library_path.sh
+[39.110s] -- Symlinking: /home/ironton/ros2_ws/install/zed_rgb_convert/share/zed_rgb_convert/environment/library_path.dsv
+[39.131s] -- Symlinking: /home/ironton/ros2_ws/install/zed_rgb_convert/share/ament_index/resource_index/package_run_dependencies/zed_rgb_convert
+[39.152s] -- Symlinking: /home/ironton/ros2_ws/install/zed_rgb_convert/share/ament_index/resource_index/parent_prefix_path/zed_rgb_convert
+[39.174s] -- Symlinking: /home/ironton/ros2_ws/install/zed_rgb_convert/share/zed_rgb_convert/environment/ament_prefix_path.sh
+[39.195s] -- Symlinking: /home/ironton/ros2_ws/install/zed_rgb_convert/share/zed_rgb_convert/environment/ament_prefix_path.dsv
+[39.216s] -- Symlinking: /home/ironton/ros2_ws/install/zed_rgb_convert/share/zed_rgb_convert/environment/path.sh
+[39.237s] -- Symlinking: /home/ironton/ros2_ws/install/zed_rgb_convert/share/zed_rgb_convert/environment/path.dsv
+[39.259s] -- Symlinking: /home/ironton/ros2_ws/install/zed_rgb_convert/share/zed_rgb_convert/local_setup.bash
+[39.282s] -- Symlinking: /home/ironton/ros2_ws/install/zed_rgb_convert/share/zed_rgb_convert/local_setup.sh
+[39.303s] -- Symlinking: /home/ironton/ros2_ws/install/zed_rgb_convert/share/zed_rgb_convert/local_setup.zsh
+[39.324s] -- Symlinking: /home/ironton/ros2_ws/install/zed_rgb_convert/share/zed_rgb_convert/local_setup.dsv
+[39.345s] -- Symlinking: /home/ironton/ros2_ws/install/zed_rgb_convert/share/zed_rgb_convert/package.dsv
+[39.367s] -- Symlinking: /home/ironton/ros2_ws/install/zed_rgb_convert/share/ament_index/resource_index/packages/zed_rgb_convert
+[39.388s] -- Symlinking: /home/ironton/ros2_ws/install/zed_rgb_convert/share/ament_index/resource_index/rclcpp_components/zed_rgb_convert
+[39.409s] -- Symlinking: /home/ironton/ros2_ws/install/zed_rgb_convert/share/zed_rgb_convert/cmake/ament_cmake_export_include_directories-extras.cmake
+[39.430s] -- Symlinking: /home/ironton/ros2_ws/install/zed_rgb_convert/share/zed_rgb_convert/cmake/ament_cmake_export_libraries-extras.cmake
+[39.450s] -- Symlinking: /home/ironton/ros2_ws/install/zed_rgb_convert/share/zed_rgb_convert/cmake/ament_cmake_export_dependencies-extras.cmake
+[39.472s] -- Symlinking: /home/ironton/ros2_ws/install/zed_rgb_convert/share/zed_rgb_convert/cmake/zed_rgb_convertConfig.cmake
+[39.493s] -- Symlinking: /home/ironton/ros2_ws/install/zed_rgb_convert/share/zed_rgb_convert/cmake/zed_rgb_convertConfig-version.cmake
+[39.513s] -- Symlinking: /home/ironton/ros2_ws/install/zed_rgb_convert/share/zed_rgb_convert/package.xml
+[39.545s] Invoked command in '/home/ironton/ros2_ws/build/zed_rgb_convert' returned '0': CMAKE_PREFIX_PATH=/home/ironton/ros2_ws/install/zed_components:/home/ironton/ros2_ws/install/zed_ros2:/home/ironton/ros2_ws/install/zed_wrapper:/opt/ros/humble /usr/bin/cmake --install /home/ironton/ros2_ws/build/zed_rgb_convert

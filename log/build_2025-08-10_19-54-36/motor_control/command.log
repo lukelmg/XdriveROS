@@ -1,0 +1,6 @@
+Invoking command in '/home/ironton/ros2_ws/build/motor_control': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake /home/ironton/ros2_ws/src/motor_control -DCMAKE_INSTALL_PREFIX=/home/ironton/ros2_ws/install/motor_control
+Invoked command in '/home/ironton/ros2_ws/build/motor_control' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake /home/ironton/ros2_ws/src/motor_control -DCMAKE_INSTALL_PREFIX=/home/ironton/ros2_ws/install/motor_control
+Invoking command in '/home/ironton/ros2_ws/build/motor_control': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/ironton/ros2_ws/build/motor_control -- -j6 -l6
+Invoked command in '/home/ironton/ros2_ws/build/motor_control' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/ironton/ros2_ws/build/motor_control -- -j6 -l6
+Invoking command in '/home/ironton/ros2_ws/build/motor_control': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --install /home/ironton/ros2_ws/build/motor_control
+Invoked command in '/home/ironton/ros2_ws/build/motor_control' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --install /home/ironton/ros2_ws/build/motor_control

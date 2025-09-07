@@ -1,0 +1,33 @@
+[0.030s] Invoking command in '/home/ironton/ros2_ws/build/zed_ros2': AMENT_PREFIX_PATH=/home/ironton/ros2_ws/install/zed_wrapper:/home/ironton/ros2_ws/install/zed_components:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/ironton/ros2_ws/install/zed_wrapper:/home/ironton/ros2_ws/install/zed_components:/opt/ros/humble LD_LIBRARY_PATH=/home/ironton/ros2_ws/install/zed_components/lib:${LD_LIBRARY_PATH} /usr/bin/cmake /home/ironton/ros2_ws/src/zed-ros2-wrapper/zed_ros2 -DCMAKE_BUILD_TYPE=Release -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/ironton/ros2_ws/install/zed_ros2
+[0.071s] -- Found ament_cmake_auto: 1.3.12 (/opt/ros/humble/share/ament_cmake_auto/cmake)
+[0.429s] -- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter 
+[0.556s] -- Override CMake install command with custom implementation using symlinks instead of copying resources
+[0.767s] -- Found ament_lint_auto: 0.12.14 (/opt/ros/humble/share/ament_lint_auto/cmake)
+[0.815s] -- Added test 'copyright' to check source files copyright and LICENSE
+[0.820s] -- Added test 'lint_cmake' to check CMake code style
+[0.821s] -- Added test 'xmllint' to check XML markup files
+[0.826s] -- Configuring done
+[0.836s] -- Generating done
+[0.841s] -- Build files have been written to: /home/ironton/ros2_ws/build/zed_ros2
+[0.854s] Invoked command in '/home/ironton/ros2_ws/build/zed_ros2' returned '0': AMENT_PREFIX_PATH=/home/ironton/ros2_ws/install/zed_wrapper:/home/ironton/ros2_ws/install/zed_components:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/ironton/ros2_ws/install/zed_wrapper:/home/ironton/ros2_ws/install/zed_components:/opt/ros/humble LD_LIBRARY_PATH=/home/ironton/ros2_ws/install/zed_components/lib:${LD_LIBRARY_PATH} /usr/bin/cmake /home/ironton/ros2_ws/src/zed-ros2-wrapper/zed_ros2 -DCMAKE_BUILD_TYPE=Release -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/ironton/ros2_ws/install/zed_ros2
+[0.859s] Invoking command in '/home/ironton/ros2_ws/build/zed_ros2': AMENT_PREFIX_PATH=/home/ironton/ros2_ws/install/zed_wrapper:/home/ironton/ros2_ws/install/zed_components:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/ironton/ros2_ws/install/zed_wrapper:/home/ironton/ros2_ws/install/zed_components:/opt/ros/humble LD_LIBRARY_PATH=/home/ironton/ros2_ws/install/zed_components/lib:${LD_LIBRARY_PATH} /usr/bin/cmake --build /home/ironton/ros2_ws/build/zed_ros2 -- -j6 -l6
+[0.954s] Invoked command in '/home/ironton/ros2_ws/build/zed_ros2' returned '0': AMENT_PREFIX_PATH=/home/ironton/ros2_ws/install/zed_wrapper:/home/ironton/ros2_ws/install/zed_components:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/ironton/ros2_ws/install/zed_wrapper:/home/ironton/ros2_ws/install/zed_components:/opt/ros/humble LD_LIBRARY_PATH=/home/ironton/ros2_ws/install/zed_components/lib:${LD_LIBRARY_PATH} /usr/bin/cmake --build /home/ironton/ros2_ws/build/zed_ros2 -- -j6 -l6
+[0.959s] Invoking command in '/home/ironton/ros2_ws/build/zed_ros2': AMENT_PREFIX_PATH=/home/ironton/ros2_ws/install/zed_wrapper:/home/ironton/ros2_ws/install/zed_components:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/ironton/ros2_ws/install/zed_wrapper:/home/ironton/ros2_ws/install/zed_components:/opt/ros/humble LD_LIBRARY_PATH=/home/ironton/ros2_ws/install/zed_components/lib:${LD_LIBRARY_PATH} /usr/bin/cmake --install /home/ironton/ros2_ws/build/zed_ros2
+[0.983s] -- Install configuration: "Release"
+[0.984s] -- Execute custom install script
+[0.985s] -- Symlinking: /home/ironton/ros2_ws/install/zed_ros2/share/ament_index/resource_index/package_run_dependencies/zed_ros2
+[1.007s] -- Symlinking: /home/ironton/ros2_ws/install/zed_ros2/share/ament_index/resource_index/parent_prefix_path/zed_ros2
+[1.030s] -- Symlinking: /home/ironton/ros2_ws/install/zed_ros2/share/zed_ros2/environment/ament_prefix_path.sh
+[1.058s] -- Symlinking: /home/ironton/ros2_ws/install/zed_ros2/share/zed_ros2/environment/ament_prefix_path.dsv
+[1.077s] -- Symlinking: /home/ironton/ros2_ws/install/zed_ros2/share/zed_ros2/environment/path.sh
+[1.097s] -- Symlinking: /home/ironton/ros2_ws/install/zed_ros2/share/zed_ros2/environment/path.dsv
+[1.119s] -- Symlinking: /home/ironton/ros2_ws/install/zed_ros2/share/zed_ros2/local_setup.bash
+[1.140s] -- Symlinking: /home/ironton/ros2_ws/install/zed_ros2/share/zed_ros2/local_setup.sh
+[1.161s] -- Symlinking: /home/ironton/ros2_ws/install/zed_ros2/share/zed_ros2/local_setup.zsh
+[1.183s] -- Symlinking: /home/ironton/ros2_ws/install/zed_ros2/share/zed_ros2/local_setup.dsv
+[1.204s] -- Symlinking: /home/ironton/ros2_ws/install/zed_ros2/share/zed_ros2/package.dsv
+[1.226s] -- Symlinking: /home/ironton/ros2_ws/install/zed_ros2/share/ament_index/resource_index/packages/zed_ros2
+[1.249s] -- Symlinking: /home/ironton/ros2_ws/install/zed_ros2/share/zed_ros2/cmake/zed_ros2Config.cmake
+[1.271s] -- Symlinking: /home/ironton/ros2_ws/install/zed_ros2/share/zed_ros2/cmake/zed_ros2Config-version.cmake
+[1.292s] -- Symlinking: /home/ironton/ros2_ws/install/zed_ros2/share/zed_ros2/package.xml
+[1.322s] Invoked command in '/home/ironton/ros2_ws/build/zed_ros2' returned '0': AMENT_PREFIX_PATH=/home/ironton/ros2_ws/install/zed_wrapper:/home/ironton/ros2_ws/install/zed_components:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/ironton/ros2_ws/install/zed_wrapper:/home/ironton/ros2_ws/install/zed_components:/opt/ros/humble LD_LIBRARY_PATH=/home/ironton/ros2_ws/install/zed_components/lib:${LD_LIBRARY_PATH} /usr/bin/cmake --install /home/ironton/ros2_ws/build/zed_ros2

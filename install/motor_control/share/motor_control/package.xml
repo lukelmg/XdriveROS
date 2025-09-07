@@ -1,0 +1,19 @@
+<?xml version="1.0"?>
+<?xml-model href="http://download.ros.org/schema/package_format3.xsd" schematypens="http://www.w3.org/2001/XMLSchema"?>
+<package format="3">
+  <name>motor_control</name>
+  <version>0.0.1</version>
+  <description>Minimal pure-Python PCA9685 motor control utilities.</description>
+  <maintainer email="ironton@todo.todo">ironton</maintainer>
+  <license>MIT</license>
+
+  <buildtool_depend>ament_python</buildtool_depend>
+
+  <exec_depend>python3</exec_depend>
+  <exec_depend>python3-smbus</exec_depend>
+  <!-- smbus2 (pip) alternatively: pip install smbus2 -->
+
+  <export>
+    <build_type>ament_python</build_type>
+  </export>
+</package>

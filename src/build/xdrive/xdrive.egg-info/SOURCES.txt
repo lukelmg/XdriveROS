@@ -1,0 +1,16 @@
+package.xml
+setup.cfg
+setup.py
+../build/xdrive/xdrive.egg-info/PKG-INFO
+../build/xdrive/xdrive.egg-info/SOURCES.txt
+../build/xdrive/xdrive.egg-info/dependency_links.txt
+../build/xdrive/xdrive.egg-info/entry_points.txt
+../build/xdrive/xdrive.egg-info/requires.txt
+../build/xdrive/xdrive.egg-info/top_level.txt
+../build/xdrive/xdrive.egg-info/zip-safe
+resource/xdrive
+test/test_copyright.py
+test/test_flake8.py
+test/test_pep257.py
+xdrive/__init__.py
+xdrive/motor_test.py

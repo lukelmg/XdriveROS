@@ -1,0 +1,42 @@
+{
+  "package_name": "i2c_pwm_board_msgs",
+  "output_dir": "/home/ironton/ros2_ws/src/build/i2c_pwm_board_msgs/rosidl_generator_c/i2c_pwm_board_msgs",
+  "template_dir": "/opt/ros/humble/share/rosidl_generator_c/cmake/../resource",
+  "idl_tuples": [
+    "/home/ironton/ros2_ws/src/build/i2c_pwm_board_msgs/rosidl_adapter/i2c_pwm_board_msgs:msg/Position.idl",
+    "/home/ironton/ros2_ws/src/build/i2c_pwm_board_msgs/rosidl_adapter/i2c_pwm_board_msgs:msg/PositionArray.idl",
+    "/home/ironton/ros2_ws/src/build/i2c_pwm_board_msgs/rosidl_adapter/i2c_pwm_board_msgs:msg/Servo.idl",
+    "/home/ironton/ros2_ws/src/build/i2c_pwm_board_msgs/rosidl_adapter/i2c_pwm_board_msgs:msg/ServoArray.idl",
+    "/home/ironton/ros2_ws/src/build/i2c_pwm_board_msgs/rosidl_adapter/i2c_pwm_board_msgs:msg/ServoConfig.idl",
+    "/home/ironton/ros2_ws/src/build/i2c_pwm_board_msgs/rosidl_adapter/i2c_pwm_board_msgs:msg/ServoConfigArray.idl",
+    "/home/ironton/ros2_ws/src/build/i2c_pwm_board_msgs/rosidl_adapter/i2c_pwm_board_msgs:srv/DriveMode.idl",
+    "/home/ironton/ros2_ws/src/build/i2c_pwm_board_msgs/rosidl_adapter/i2c_pwm_board_msgs:srv/IntValue.idl",
+    "/home/ironton/ros2_ws/src/build/i2c_pwm_board_msgs/rosidl_adapter/i2c_pwm_board_msgs:srv/ServosConfig.idl",
+    "/home/ironton/ros2_ws/src/build/i2c_pwm_board_msgs/rosidl_adapter/i2c_pwm_board_msgs:srv/StopServos.idl"
+  ],
+  "target_dependencies": [
+    "/opt/ros/humble/share/rosidl_generator_c/cmake/../../../lib/rosidl_generator_c/rosidl_generator_c",
+    "/opt/ros/humble/share/rosidl_generator_c/cmake/../../../local/lib/python3.10/dist-packages/rosidl_generator_c/__init__.py",
+    "/opt/ros/humble/share/rosidl_generator_c/cmake/../resource/action__type_support.h.em",
+    "/opt/ros/humble/share/rosidl_generator_c/cmake/../resource/idl.h.em",
+    "/opt/ros/humble/share/rosidl_generator_c/cmake/../resource/idl__functions.c.em",
+    "/opt/ros/humble/share/rosidl_generator_c/cmake/../resource/idl__functions.h.em",
+    "/opt/ros/humble/share/rosidl_generator_c/cmake/../resource/idl__struct.h.em",
+    "/opt/ros/humble/share/rosidl_generator_c/cmake/../resource/idl__type_support.h.em",
+    "/opt/ros/humble/share/rosidl_generator_c/cmake/../resource/msg__functions.c.em",
+    "/opt/ros/humble/share/rosidl_generator_c/cmake/../resource/msg__functions.h.em",
+    "/opt/ros/humble/share/rosidl_generator_c/cmake/../resource/msg__struct.h.em",
+    "/opt/ros/humble/share/rosidl_generator_c/cmake/../resource/msg__type_support.h.em",
+    "/opt/ros/humble/share/rosidl_generator_c/cmake/../resource/srv__type_support.h.em",
+    "/home/ironton/ros2_ws/src/build/i2c_pwm_board_msgs/rosidl_adapter/i2c_pwm_board_msgs/msg/Position.idl",
+    "/home/ironton/ros2_ws/src/build/i2c_pwm_board_msgs/rosidl_adapter/i2c_pwm_board_msgs/msg/PositionArray.idl",
+    "/home/ironton/ros2_ws/src/build/i2c_pwm_board_msgs/rosidl_adapter/i2c_pwm_board_msgs/msg/Servo.idl",
+    "/home/ironton/ros2_ws/src/build/i2c_pwm_board_msgs/rosidl_adapter/i2c_pwm_board_msgs/msg/ServoArray.idl",
+    "/home/ironton/ros2_ws/src/build/i2c_pwm_board_msgs/rosidl_adapter/i2c_pwm_board_msgs/msg/ServoConfig.idl",
+    "/home/ironton/ros2_ws/src/build/i2c_pwm_board_msgs/rosidl_adapter/i2c_pwm_board_msgs/msg/ServoConfigArray.idl",
+    "/home/ironton/ros2_ws/src/build/i2c_pwm_board_msgs/rosidl_adapter/i2c_pwm_board_msgs/srv/DriveMode.idl",
+    "/home/ironton/ros2_ws/src/build/i2c_pwm_board_msgs/rosidl_adapter/i2c_pwm_board_msgs/srv/IntValue.idl",
+    "/home/ironton/ros2_ws/src/build/i2c_pwm_board_msgs/rosidl_adapter/i2c_pwm_board_msgs/srv/ServosConfig.idl",
+    "/home/ironton/ros2_ws/src/build/i2c_pwm_board_msgs/rosidl_adapter/i2c_pwm_board_msgs/srv/StopServos.idl"
+  ]
+}

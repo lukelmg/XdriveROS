@@ -1,0 +1,26 @@
+[1.680s] Invoking command in '/home/ironton/ros2_ws/build/xdrive_control': PYTHONPATH=/home/ironton/ros2_ws/build/xdrive_control/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/ironton/ros2_ws/install/xdrive_control/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/ironton/ros2_ws/build/xdrive_control/build --no-deps symlink_data
+[2.172s] running develop
+[2.473s] running egg_info
+[2.473s] creating xdrive_control.egg-info
+[2.473s] writing xdrive_control.egg-info/PKG-INFO
+[2.474s] writing dependency_links to xdrive_control.egg-info/dependency_links.txt
+[2.474s] writing entry points to xdrive_control.egg-info/entry_points.txt
+[2.474s] writing requirements to xdrive_control.egg-info/requires.txt
+[2.474s] writing top-level names to xdrive_control.egg-info/top_level.txt
+[2.475s] writing manifest file 'xdrive_control.egg-info/SOURCES.txt'
+[2.478s] reading manifest file 'xdrive_control.egg-info/SOURCES.txt'
+[2.479s] writing manifest file 'xdrive_control.egg-info/SOURCES.txt'
+[2.576s] running build_ext
+[2.576s] Creating /home/ironton/ros2_ws/install/xdrive_control/lib/python3.10/site-packages/xdrive-control.egg-link (link to .)
+[2.578s] Installing xdrive_node script to /home/ironton/ros2_ws/install/xdrive_control/lib/xdrive_control
+[2.579s] 
+[2.579s] Installed /home/ironton/ros2_ws/build/xdrive_control
+[2.579s] running symlink_data
+[2.579s] creating /home/ironton/ros2_ws/install/xdrive_control/share/ament_index
+[2.579s] creating /home/ironton/ros2_ws/install/xdrive_control/share/ament_index/resource_index
+[2.579s] creating /home/ironton/ros2_ws/install/xdrive_control/share/ament_index/resource_index/packages
+[2.579s] symbolically linking /home/ironton/ros2_ws/build/xdrive_control/resource/xdrive_control -> /home/ironton/ros2_ws/install/xdrive_control/share/ament_index/resource_index/packages
+[2.580s] symbolically linking /home/ironton/ros2_ws/build/xdrive_control/package.xml -> /home/ironton/ros2_ws/install/xdrive_control/share/xdrive_control
+[2.580s] creating /home/ironton/ros2_ws/install/xdrive_control/share/xdrive_control/launch
+[2.580s] symbolically linking /home/ironton/ros2_ws/build/xdrive_control/launch/xdrive_node.launch.py -> /home/ironton/ros2_ws/install/xdrive_control/share/xdrive_control/launch
+[2.662s] Invoked command in '/home/ironton/ros2_ws/build/xdrive_control' returned '0': PYTHONPATH=/home/ironton/ros2_ws/build/xdrive_control/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/ironton/ros2_ws/install/xdrive_control/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/ironton/ros2_ws/build/xdrive_control/build --no-deps symlink_data

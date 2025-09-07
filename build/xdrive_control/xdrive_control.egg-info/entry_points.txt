@@ -1,0 +1,3 @@
+[console_scripts]
+xdrive_node = xdrive_control.xdrive_node:main
+

@@ -1,0 +1,35 @@
+running egg_info
+creating ../build/xdrive/xdrive.egg-info
+writing ../build/xdrive/xdrive.egg-info/PKG-INFO
+writing dependency_links to ../build/xdrive/xdrive.egg-info/dependency_links.txt
+writing entry points to ../build/xdrive/xdrive.egg-info/entry_points.txt
+writing requirements to ../build/xdrive/xdrive.egg-info/requires.txt
+writing top-level names to ../build/xdrive/xdrive.egg-info/top_level.txt
+writing manifest file '../build/xdrive/xdrive.egg-info/SOURCES.txt'
+reading manifest file '../build/xdrive/xdrive.egg-info/SOURCES.txt'
+writing manifest file '../build/xdrive/xdrive.egg-info/SOURCES.txt'
+running build
+running build_py
+creating /home/ironton/ros2_ws/src/build/xdrive/build
+creating /home/ironton/ros2_ws/src/build/xdrive/build/lib
+creating /home/ironton/ros2_ws/src/build/xdrive/build/lib/xdrive
+copying xdrive/motor_test.py -> /home/ironton/ros2_ws/src/build/xdrive/build/lib/xdrive
+copying xdrive/__init__.py -> /home/ironton/ros2_ws/src/build/xdrive/build/lib/xdrive
+running install
+running install_lib
+creating /home/ironton/ros2_ws/src/install/xdrive/lib/python3.10/site-packages/xdrive
+copying /home/ironton/ros2_ws/src/build/xdrive/build/lib/xdrive/motor_test.py -> /home/ironton/ros2_ws/src/install/xdrive/lib/python3.10/site-packages/xdrive
+copying /home/ironton/ros2_ws/src/build/xdrive/build/lib/xdrive/__init__.py -> /home/ironton/ros2_ws/src/install/xdrive/lib/python3.10/site-packages/xdrive
+byte-compiling /home/ironton/ros2_ws/src/install/xdrive/lib/python3.10/site-packages/xdrive/motor_test.py to motor_test.cpython-310.pyc
+byte-compiling /home/ironton/ros2_ws/src/install/xdrive/lib/python3.10/site-packages/xdrive/__init__.py to __init__.cpython-310.pyc
+running install_data
+creating /home/ironton/ros2_ws/src/install/xdrive/share/ament_index
+creating /home/ironton/ros2_ws/src/install/xdrive/share/ament_index/resource_index
+creating /home/ironton/ros2_ws/src/install/xdrive/share/ament_index/resource_index/packages
+copying resource/xdrive -> /home/ironton/ros2_ws/src/install/xdrive/share/ament_index/resource_index/packages
+copying package.xml -> /home/ironton/ros2_ws/src/install/xdrive/share/xdrive
+running install_egg_info
+Copying ../build/xdrive/xdrive.egg-info to /home/ironton/ros2_ws/src/install/xdrive/lib/python3.10/site-packages/xdrive-0.0.0-py3.10.egg-info
+running install_scripts
+Installing motor_test script to /home/ironton/ros2_ws/src/install/xdrive/lib/xdrive
+writing list of installed files to '/home/ironton/ros2_ws/src/build/xdrive/install.log'

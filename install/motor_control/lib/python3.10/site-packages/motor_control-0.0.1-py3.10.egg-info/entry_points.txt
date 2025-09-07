@@ -1,0 +1,4 @@
+[console_scripts]
+motor_control = motor_control.motor_control_cli:main
+motor_drive_example = motor_control.motor_drive_example:main
+

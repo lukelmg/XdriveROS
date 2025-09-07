@@ -1,0 +1,37 @@
+[1.799s] Invoking command in '/home/ironton/ros2_ws/src/xdrive': PYTHONPATH=/home/ironton/ros2_ws/src/build/xdrive/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/ironton/ros2_ws/src/install/xdrive/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../build/xdrive build --build-base /home/ironton/ros2_ws/src/build/xdrive/build install --record /home/ironton/ros2_ws/src/build/xdrive/install.log --single-version-externally-managed install_data
+[2.325s] running egg_info
+[2.325s] creating ../build/xdrive/xdrive.egg-info
+[2.326s] writing ../build/xdrive/xdrive.egg-info/PKG-INFO
+[2.326s] writing dependency_links to ../build/xdrive/xdrive.egg-info/dependency_links.txt
+[2.326s] writing entry points to ../build/xdrive/xdrive.egg-info/entry_points.txt
+[2.326s] writing requirements to ../build/xdrive/xdrive.egg-info/requires.txt
+[2.326s] writing top-level names to ../build/xdrive/xdrive.egg-info/top_level.txt
+[2.326s] writing manifest file '../build/xdrive/xdrive.egg-info/SOURCES.txt'
+[2.327s] reading manifest file '../build/xdrive/xdrive.egg-info/SOURCES.txt'
+[2.329s] writing manifest file '../build/xdrive/xdrive.egg-info/SOURCES.txt'
+[2.330s] running build
+[2.330s] running build_py
+[2.330s] creating /home/ironton/ros2_ws/src/build/xdrive/build
+[2.331s] creating /home/ironton/ros2_ws/src/build/xdrive/build/lib
+[2.331s] creating /home/ironton/ros2_ws/src/build/xdrive/build/lib/xdrive
+[2.331s] copying xdrive/motor_test.py -> /home/ironton/ros2_ws/src/build/xdrive/build/lib/xdrive
+[2.332s] copying xdrive/__init__.py -> /home/ironton/ros2_ws/src/build/xdrive/build/lib/xdrive
+[2.333s] running install
+[2.333s] running install_lib
+[2.333s] creating /home/ironton/ros2_ws/src/install/xdrive/lib/python3.10/site-packages/xdrive
+[2.334s] copying /home/ironton/ros2_ws/src/build/xdrive/build/lib/xdrive/motor_test.py -> /home/ironton/ros2_ws/src/install/xdrive/lib/python3.10/site-packages/xdrive
+[2.336s] copying /home/ironton/ros2_ws/src/build/xdrive/build/lib/xdrive/__init__.py -> /home/ironton/ros2_ws/src/install/xdrive/lib/python3.10/site-packages/xdrive
+[2.338s] byte-compiling /home/ironton/ros2_ws/src/install/xdrive/lib/python3.10/site-packages/xdrive/motor_test.py to motor_test.cpython-310.pyc
+[2.338s] byte-compiling /home/ironton/ros2_ws/src/install/xdrive/lib/python3.10/site-packages/xdrive/__init__.py to __init__.cpython-310.pyc
+[2.338s] running install_data
+[2.338s] creating /home/ironton/ros2_ws/src/install/xdrive/share/ament_index
+[2.338s] creating /home/ironton/ros2_ws/src/install/xdrive/share/ament_index/resource_index
+[2.338s] creating /home/ironton/ros2_ws/src/install/xdrive/share/ament_index/resource_index/packages
+[2.339s] copying resource/xdrive -> /home/ironton/ros2_ws/src/install/xdrive/share/ament_index/resource_index/packages
+[2.340s] copying package.xml -> /home/ironton/ros2_ws/src/install/xdrive/share/xdrive
+[2.340s] running install_egg_info
+[2.345s] Copying ../build/xdrive/xdrive.egg-info to /home/ironton/ros2_ws/src/install/xdrive/lib/python3.10/site-packages/xdrive-0.0.0-py3.10.egg-info
+[2.347s] running install_scripts
+[2.384s] Installing motor_test script to /home/ironton/ros2_ws/src/install/xdrive/lib/xdrive
+[2.385s] writing list of installed files to '/home/ironton/ros2_ws/src/build/xdrive/install.log'
+[2.522s] Invoked command in '/home/ironton/ros2_ws/src/xdrive' returned '0': PYTHONPATH=/home/ironton/ros2_ws/src/build/xdrive/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/ironton/ros2_ws/src/install/xdrive/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../build/xdrive build --build-base /home/ironton/ros2_ws/src/build/xdrive/build install --record /home/ironton/ros2_ws/src/build/xdrive/install.log --single-version-externally-managed install_data

@@ -1,0 +1,72 @@
+[0.057s] Invoking command in '/home/ironton/ros2_ws/build/zed_tutorial_depth': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake /home/ironton/ros2_ws/src/zed-ros2-examples/tutorials/zed_depth_tutorial -DCMAKE_BUILD_TYPE=Release -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/ironton/ros2_ws/install/zed_tutorial_depth
+[0.173s] -- The C compiler identification is GNU 11.4.0
+[0.282s] -- The CXX compiler identification is GNU 11.4.0
+[0.296s] -- Detecting C compiler ABI info
+[0.422s] -- Detecting C compiler ABI info - done
+[0.435s] -- Check for working C compiler: /usr/bin/cc - skipped
+[0.435s] -- Detecting C compile features
+[0.435s] -- Detecting C compile features - done
+[0.441s] -- Detecting CXX compiler ABI info
+[0.592s] -- Detecting CXX compiler ABI info - done
+[0.605s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[0.605s] -- Detecting CXX compile features
+[0.606s] -- Detecting CXX compile features - done
+[0.614s] -- Found ament_cmake_auto: 1.3.12 (/opt/ros/humble/share/ament_cmake_auto/cmake)
+[0.946s] -- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter 
+[1.085s] -- Override CMake install command with custom implementation using symlinks instead of copying resources
+[1.340s] -- Found rosidl_generator_c: 3.1.7 (/opt/ros/humble/share/rosidl_generator_c/cmake)
+[1.348s] -- Found rosidl_adapter: 3.1.7 (/opt/ros/humble/share/rosidl_adapter/cmake)
+[1.361s] -- Found rosidl_generator_cpp: 3.1.7 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)
+[1.381s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[1.408s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[1.481s] -- Found rmw_implementation_cmake: 6.1.2 (/opt/ros/humble/share/rmw_implementation_cmake/cmake)
+[1.486s] -- Found rmw_fastrtps_cpp: 6.2.8 (/opt/ros/humble/share/rmw_fastrtps_cpp/cmake)
+[1.626s] -- Found OpenSSL: /usr/lib/aarch64-linux-gnu/libcrypto.so (found version "3.0.2")  
+[1.676s] -- Found FastRTPS: /opt/ros/humble/include  
+[1.748s] -- Using RMW implementation 'rmw_fastrtps_cpp' as default
+[1.763s] -- Looking for pthread.h
+[1.896s] -- Looking for pthread.h - found
+[1.897s] -- Performing Test CMAKE_HAVE_LIBC_PTHREAD
+[2.039s] -- Performing Test CMAKE_HAVE_LIBC_PTHREAD - Success
+[2.043s] -- Found Threads: TRUE  
+[2.216s] -- Found ament_lint_auto: 0.12.14 (/opt/ros/humble/share/ament_lint_auto/cmake)
+[2.254s] -- Added test 'copyright' to check source files copyright and LICENSE
+[2.255s] -- Added test 'cppcheck' to perform static code analysis on C / C++ code
+[2.256s] -- Configured cppcheck include dirs: 
+[2.257s] -- Configured cppcheck exclude dirs and/or files: 
+[2.988s] -- Added test 'cpplint' to check C / C++ code against the Google style
+[2.988s] -- Configured cpplint exclude dirs and/or files: 
+[4.154s] -- Added test 'lint_cmake' to check CMake code style
+[4.155s] -- Added test 'uncrustify' to check C / C++ code style
+[4.156s] -- Configured uncrustify additional arguments: 
+[4.158s] -- Added test 'xmllint' to check XML markup files
+[4.159s] -- Added test 'clang_format' to check C / C++ code style
+[4.161s] -- Configuring done
+[4.190s] -- Generating done
+[4.201s] -- Build files have been written to: /home/ironton/ros2_ws/build/zed_tutorial_depth
+[4.343s] Invoked command in '/home/ironton/ros2_ws/build/zed_tutorial_depth' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake /home/ironton/ros2_ws/src/zed-ros2-examples/tutorials/zed_depth_tutorial -DCMAKE_BUILD_TYPE=Release -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/ironton/ros2_ws/install/zed_tutorial_depth
+[4.343s] Invoking command in '/home/ironton/ros2_ws/build/zed_tutorial_depth': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/ironton/ros2_ws/build/zed_tutorial_depth -- -j6 -l6
+[4.435s] [ 50%] [32mBuilding CXX object CMakeFiles/zed_tutorial_depth.dir/src/zed_depth_sub_tutorial.cpp.o[0m
+[34.625s] [100%] [32m[1mLinking CXX executable zed_tutorial_depth[0m
+[35.978s] [100%] Built target zed_tutorial_depth
+[36.034s] Invoked command in '/home/ironton/ros2_ws/build/zed_tutorial_depth' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/ironton/ros2_ws/build/zed_tutorial_depth -- -j6 -l6
+[36.048s] Invoking command in '/home/ironton/ros2_ws/build/zed_tutorial_depth': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --install /home/ironton/ros2_ws/build/zed_tutorial_depth
+[36.118s] -- Install configuration: "Release"
+[36.118s] -- Execute custom install script
+[36.119s] -- Symlinking: /home/ironton/ros2_ws/install/zed_tutorial_depth/lib/zed_tutorial_depth/zed_tutorial_depth
+[36.147s] -- Symlinking: /home/ironton/ros2_ws/install/zed_tutorial_depth/share/ament_index/resource_index/package_run_dependencies/zed_tutorial_depth
+[36.175s] -- Symlinking: /home/ironton/ros2_ws/install/zed_tutorial_depth/share/ament_index/resource_index/parent_prefix_path/zed_tutorial_depth
+[36.254s] -- Symlinking: /home/ironton/ros2_ws/install/zed_tutorial_depth/share/zed_tutorial_depth/environment/ament_prefix_path.sh
+[36.287s] -- Symlinking: /home/ironton/ros2_ws/install/zed_tutorial_depth/share/zed_tutorial_depth/environment/ament_prefix_path.dsv
+[36.335s] -- Symlinking: /home/ironton/ros2_ws/install/zed_tutorial_depth/share/zed_tutorial_depth/environment/path.sh
+[36.379s] -- Symlinking: /home/ironton/ros2_ws/install/zed_tutorial_depth/share/zed_tutorial_depth/environment/path.dsv
+[36.427s] -- Symlinking: /home/ironton/ros2_ws/install/zed_tutorial_depth/share/zed_tutorial_depth/local_setup.bash
+[36.468s] -- Symlinking: /home/ironton/ros2_ws/install/zed_tutorial_depth/share/zed_tutorial_depth/local_setup.sh
+[36.494s] -- Symlinking: /home/ironton/ros2_ws/install/zed_tutorial_depth/share/zed_tutorial_depth/local_setup.zsh
+[36.539s] -- Symlinking: /home/ironton/ros2_ws/install/zed_tutorial_depth/share/zed_tutorial_depth/local_setup.dsv
+[36.591s] -- Symlinking: /home/ironton/ros2_ws/install/zed_tutorial_depth/share/zed_tutorial_depth/package.dsv
+[36.639s] -- Symlinking: /home/ironton/ros2_ws/install/zed_tutorial_depth/share/ament_index/resource_index/packages/zed_tutorial_depth
+[36.687s] -- Symlinking: /home/ironton/ros2_ws/install/zed_tutorial_depth/share/zed_tutorial_depth/cmake/zed_tutorial_depthConfig.cmake
+[36.739s] -- Symlinking: /home/ironton/ros2_ws/install/zed_tutorial_depth/share/zed_tutorial_depth/cmake/zed_tutorial_depthConfig-version.cmake
+[36.784s] -- Symlinking: /home/ironton/ros2_ws/install/zed_tutorial_depth/share/zed_tutorial_depth/package.xml
+[36.859s] Invoked command in '/home/ironton/ros2_ws/build/zed_tutorial_depth' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --install /home/ironton/ros2_ws/build/zed_tutorial_depth

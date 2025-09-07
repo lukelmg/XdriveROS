@@ -1,0 +1,2 @@
+[0.072s] Invoking command in '/home/ironton/ros2_ws/src/build/zed_components': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble:/home/ironton/ros2_ws/install/xdrive_control /usr/bin/cmake --build /home/ironton/ros2_ws/src/build/zed_components -- -j6 -l6
+[0.307s] gmake: *** [Makefile:523: cmake_check_build_system] Interrupt

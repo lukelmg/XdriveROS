@@ -1,0 +1,83 @@
+[0.146s] Invoking command in '/home/ironton/ros2_ws/build/zed_topic_benchmark_component': AMENT_PREFIX_PATH=/home/ironton/ros2_ws/install/zed_topic_benchmark_interfaces:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/ironton/ros2_ws/install/zed_topic_benchmark_interfaces:/home/ironton/ros2_ws/install/zed_ros2:/home/ironton/ros2_ws/install/zed_wrapper:/home/ironton/ros2_ws/install/zed_components:/opt/ros/humble LD_LIBRARY_PATH=/home/ironton/ros2_ws/install/zed_topic_benchmark_interfaces/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/ironton/ros2_ws/install/zed_topic_benchmark_interfaces/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake /home/ironton/ros2_ws/src/zed-ros2-examples/tools/zed_benchmark_component -DCMAKE_BUILD_TYPE=Release -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/ironton/ros2_ws/install/zed_topic_benchmark_component
+[0.423s] -- The C compiler identification is GNU 11.4.0
+[0.677s] -- The CXX compiler identification is GNU 11.4.0
+[0.698s] -- Detecting C compiler ABI info
+[1.105s] -- Detecting C compiler ABI info - done
+[1.117s] -- Check for working C compiler: /usr/bin/cc - skipped
+[1.126s] -- Detecting C compile features
+[1.126s] -- Detecting C compile features - done
+[1.132s] -- Detecting CXX compiler ABI info
+[1.535s] -- Detecting CXX compiler ABI info - done
+[1.547s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[1.557s] -- Detecting CXX compile features
+[1.558s] -- Detecting CXX compile features - done
+[1.566s] -- Found ament_cmake_auto: 1.3.12 (/opt/ros/humble/share/ament_cmake_auto/cmake)
+[2.120s] -- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter 
+[2.259s] -- Override CMake install command with custom implementation using symlinks instead of copying resources
+[2.582s] -- Found rosidl_generator_c: 3.1.7 (/opt/ros/humble/share/rosidl_generator_c/cmake)
+[2.593s] -- Found rosidl_adapter: 3.1.7 (/opt/ros/humble/share/rosidl_adapter/cmake)
+[2.608s] -- Found rosidl_generator_cpp: 3.1.7 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)
+[2.631s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[2.662s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[2.841s] -- Found rmw_implementation_cmake: 6.1.2 (/opt/ros/humble/share/rmw_implementation_cmake/cmake)
+[2.846s] -- Found rmw_fastrtps_cpp: 6.2.8 (/opt/ros/humble/share/rmw_fastrtps_cpp/cmake)
+[3.058s] -- Found OpenSSL: /usr/lib/aarch64-linux-gnu/libcrypto.so (found version "3.0.2")  
+[3.119s] -- Found FastRTPS: /opt/ros/humble/include  
+[3.257s] -- Using RMW implementation 'rmw_fastrtps_cpp' as default
+[3.275s] -- Looking for pthread.h
+[3.522s] -- Looking for pthread.h - found
+[3.522s] -- Performing Test CMAKE_HAVE_LIBC_PTHREAD
+[3.769s] -- Performing Test CMAKE_HAVE_LIBC_PTHREAD - Success
+[3.771s] -- Found Threads: TRUE  
+[3.913s] -- Found rclcpp_components: 16.0.14 (/opt/ros/humble/share/rclcpp_components/cmake)
+[4.030s] -- Found ament_lint_auto: 0.12.14 (/opt/ros/humble/share/ament_lint_auto/cmake)
+[4.121s] -- Added test 'copyright' to check source files copyright and LICENSE
+[4.124s] -- Added test 'cppcheck' to perform static code analysis on C / C++ code
+[4.124s] -- Configured cppcheck include dirs: $<BUILD_INTERFACE:/home/ironton/ros2_ws/src/zed-ros2-examples/tools/zed_benchmark_component/src/include>;$<BUILD_INTERFACE:/home/ironton/ros2_ws/src/zed-ros2-examples/tools/zed_benchmark_component/src/component/include>
+[4.125s] -- Configured cppcheck exclude dirs and/or files: 
+[4.139s] -- Added test 'cpplint' to check C / C++ code against the Google style
+[4.139s] -- Configured cpplint exclude dirs and/or files: 
+[4.151s] -- Added test 'lint_cmake' to check CMake code style
+[4.154s] -- Added test 'uncrustify' to check C / C++ code style
+[4.154s] -- Configured uncrustify additional arguments: 
+[4.155s] -- Added test 'xmllint' to check XML markup files
+[4.158s] -- Added test 'clang_format' to check C / C++ code style
+[4.169s] -- Configuring done
+[4.233s] -- Generating done
+[4.255s] -- Build files have been written to: /home/ironton/ros2_ws/build/zed_topic_benchmark_component
+[4.310s] Invoked command in '/home/ironton/ros2_ws/build/zed_topic_benchmark_component' returned '0': AMENT_PREFIX_PATH=/home/ironton/ros2_ws/install/zed_topic_benchmark_interfaces:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/ironton/ros2_ws/install/zed_topic_benchmark_interfaces:/home/ironton/ros2_ws/install/zed_ros2:/home/ironton/ros2_ws/install/zed_wrapper:/home/ironton/ros2_ws/install/zed_components:/opt/ros/humble LD_LIBRARY_PATH=/home/ironton/ros2_ws/install/zed_topic_benchmark_interfaces/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/ironton/ros2_ws/install/zed_topic_benchmark_interfaces/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake /home/ironton/ros2_ws/src/zed-ros2-examples/tools/zed_benchmark_component -DCMAKE_BUILD_TYPE=Release -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/ironton/ros2_ws/install/zed_topic_benchmark_component
+[4.311s] Invoking command in '/home/ironton/ros2_ws/build/zed_topic_benchmark_component': AMENT_PREFIX_PATH=/home/ironton/ros2_ws/install/zed_topic_benchmark_interfaces:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/ironton/ros2_ws/install/zed_topic_benchmark_interfaces:/home/ironton/ros2_ws/install/zed_ros2:/home/ironton/ros2_ws/install/zed_wrapper:/home/ironton/ros2_ws/install/zed_components:/opt/ros/humble LD_LIBRARY_PATH=/home/ironton/ros2_ws/install/zed_topic_benchmark_interfaces/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/ironton/ros2_ws/install/zed_topic_benchmark_interfaces/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --build /home/ironton/ros2_ws/build/zed_topic_benchmark_component -- -j6 -l6
+[6.723s] [ 33%] [32mBuilding CXX object CMakeFiles/zed_topic_benchmark_component.dir/src/component/src/topic_benchmark_component.cpp.o[0m
+[6.723s] [ 66%] [32mBuilding CXX object CMakeFiles/zed_topic_benchmark_component.dir/src/component/src/winavg.cpp.o[0m
+[26.814s] [100%] [32m[1mLinking CXX shared library libzed_topic_benchmark_component.so[0m
+[27.237s] [100%] Built target zed_topic_benchmark_component
+[27.289s] Invoked command in '/home/ironton/ros2_ws/build/zed_topic_benchmark_component' returned '0': AMENT_PREFIX_PATH=/home/ironton/ros2_ws/install/zed_topic_benchmark_interfaces:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/ironton/ros2_ws/install/zed_topic_benchmark_interfaces:/home/ironton/ros2_ws/install/zed_ros2:/home/ironton/ros2_ws/install/zed_wrapper:/home/ironton/ros2_ws/install/zed_components:/opt/ros/humble LD_LIBRARY_PATH=/home/ironton/ros2_ws/install/zed_topic_benchmark_interfaces/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/ironton/ros2_ws/install/zed_topic_benchmark_interfaces/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --build /home/ironton/ros2_ws/build/zed_topic_benchmark_component -- -j6 -l6
+[27.314s] Invoking command in '/home/ironton/ros2_ws/build/zed_topic_benchmark_component': AMENT_PREFIX_PATH=/home/ironton/ros2_ws/install/zed_topic_benchmark_interfaces:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/ironton/ros2_ws/install/zed_topic_benchmark_interfaces:/home/ironton/ros2_ws/install/zed_ros2:/home/ironton/ros2_ws/install/zed_wrapper:/home/ironton/ros2_ws/install/zed_components:/opt/ros/humble LD_LIBRARY_PATH=/home/ironton/ros2_ws/install/zed_topic_benchmark_interfaces/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/ironton/ros2_ws/install/zed_topic_benchmark_interfaces/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --install /home/ironton/ros2_ws/build/zed_topic_benchmark_component
+[30.316s] -- Install configuration: "Release"
+[30.317s] -- Execute custom install script
+[30.317s] -- Symlinking: /home/ironton/ros2_ws/install/zed_topic_benchmark_component/lib/libzed_topic_benchmark_component.so
+[30.317s] -- Symlinking: /home/ironton/ros2_ws/install/zed_topic_benchmark_component/include/zed_topic_benchmark_component/topic_benchmark_component.hpp
+[30.317s] -- Symlinking: /home/ironton/ros2_ws/install/zed_topic_benchmark_component/include/zed_topic_benchmark_component/winavg.hpp
+[30.317s] -- Symlinking: /home/ironton/ros2_ws/install/zed_topic_benchmark_component/include/zed_topic_benchmark_component/visibility_control.hpp
+[30.317s] -- Symlinking: /home/ironton/ros2_ws/install/zed_topic_benchmark_component/share/zed_topic_benchmark_component/environment/library_path.sh
+[30.318s] -- Symlinking: /home/ironton/ros2_ws/install/zed_topic_benchmark_component/share/zed_topic_benchmark_component/environment/library_path.dsv
+[30.318s] -- Symlinking: /home/ironton/ros2_ws/install/zed_topic_benchmark_component/share/ament_index/resource_index/package_run_dependencies/zed_topic_benchmark_component
+[30.318s] -- Symlinking: /home/ironton/ros2_ws/install/zed_topic_benchmark_component/share/ament_index/resource_index/parent_prefix_path/zed_topic_benchmark_component
+[30.318s] -- Symlinking: /home/ironton/ros2_ws/install/zed_topic_benchmark_component/share/zed_topic_benchmark_component/environment/ament_prefix_path.sh
+[30.318s] -- Symlinking: /home/ironton/ros2_ws/install/zed_topic_benchmark_component/share/zed_topic_benchmark_component/environment/ament_prefix_path.dsv
+[30.318s] -- Symlinking: /home/ironton/ros2_ws/install/zed_topic_benchmark_component/share/zed_topic_benchmark_component/environment/path.sh
+[30.318s] -- Symlinking: /home/ironton/ros2_ws/install/zed_topic_benchmark_component/share/zed_topic_benchmark_component/environment/path.dsv
+[30.318s] -- Symlinking: /home/ironton/ros2_ws/install/zed_topic_benchmark_component/share/zed_topic_benchmark_component/local_setup.bash
+[30.318s] -- Symlinking: /home/ironton/ros2_ws/install/zed_topic_benchmark_component/share/zed_topic_benchmark_component/local_setup.sh
+[30.318s] -- Symlinking: /home/ironton/ros2_ws/install/zed_topic_benchmark_component/share/zed_topic_benchmark_component/local_setup.zsh
+[30.319s] -- Symlinking: /home/ironton/ros2_ws/install/zed_topic_benchmark_component/share/zed_topic_benchmark_component/local_setup.dsv
+[30.319s] -- Symlinking: /home/ironton/ros2_ws/install/zed_topic_benchmark_component/share/zed_topic_benchmark_component/package.dsv
+[30.319s] -- Symlinking: /home/ironton/ros2_ws/install/zed_topic_benchmark_component/share/ament_index/resource_index/packages/zed_topic_benchmark_component
+[30.319s] -- Symlinking: /home/ironton/ros2_ws/install/zed_topic_benchmark_component/share/ament_index/resource_index/rclcpp_components/zed_topic_benchmark_component
+[30.319s] -- Symlinking: /home/ironton/ros2_ws/install/zed_topic_benchmark_component/share/zed_topic_benchmark_component/cmake/ament_cmake_export_include_directories-extras.cmake
+[30.319s] -- Symlinking: /home/ironton/ros2_ws/install/zed_topic_benchmark_component/share/zed_topic_benchmark_component/cmake/ament_cmake_export_libraries-extras.cmake
+[30.319s] -- Symlinking: /home/ironton/ros2_ws/install/zed_topic_benchmark_component/share/zed_topic_benchmark_component/cmake/ament_cmake_export_dependencies-extras.cmake
+[30.319s] -- Symlinking: /home/ironton/ros2_ws/install/zed_topic_benchmark_component/share/zed_topic_benchmark_component/cmake/zed_topic_benchmark_componentConfig.cmake
+[30.319s] -- Symlinking: /home/ironton/ros2_ws/install/zed_topic_benchmark_component/share/zed_topic_benchmark_component/cmake/zed_topic_benchmark_componentConfig-version.cmake
+[30.319s] -- Symlinking: /home/ironton/ros2_ws/install/zed_topic_benchmark_component/share/zed_topic_benchmark_component/package.xml
+[30.329s] Invoked command in '/home/ironton/ros2_ws/build/zed_topic_benchmark_component' returned '0': AMENT_PREFIX_PATH=/home/ironton/ros2_ws/install/zed_topic_benchmark_interfaces:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/ironton/ros2_ws/install/zed_topic_benchmark_interfaces:/home/ironton/ros2_ws/install/zed_ros2:/home/ironton/ros2_ws/install/zed_wrapper:/home/ironton/ros2_ws/install/zed_components:/opt/ros/humble LD_LIBRARY_PATH=/home/ironton/ros2_ws/install/zed_topic_benchmark_interfaces/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/ironton/ros2_ws/install/zed_topic_benchmark_interfaces/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --install /home/ironton/ros2_ws/build/zed_topic_benchmark_component
